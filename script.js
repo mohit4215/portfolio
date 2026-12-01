@@ -656,8 +656,9 @@ function initEditorialPortfolio() {
     }
 
     // ==========================================
-    // 7. ARCHIVAL GALLERY LIGHTBOX
+    // 7. ARCHIVAL GALLERY FILTERS & LIGHTBOX
     // ==========================================
+    const galleryFilterBtns = document.querySelectorAll('#gallery-filter-bar .filter-pill');
     const galleryCards = document.querySelectorAll('.gallery-card');
     const galleryLightbox = document.getElementById('gallery-lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
@@ -669,16 +670,37 @@ function initEditorialPortfolio() {
 
     let activeGalleryIdx = 0;
 
+    function getVisibleGalleryCards() {
+        return Array.from(galleryCards).filter((c) => !c.classList.contains('is-filtered-out'));
+    }
+
+    galleryFilterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const filter = btn.getAttribute('data-gallery-filter');
+            SoundEngine.playClick();
+
+            galleryFilterBtns.forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+
+            galleryCards.forEach((card) => {
+                const cat = card.getAttribute('data-gallery-cat') || '';
+                const match = filter === 'all' || cat === filter;
+                card.classList.toggle('is-filtered-out', !match);
+            });
+        });
+    });
+
     function openGallery(idx) {
-        if (!galleryLightbox || !galleryCards[idx]) return;
+        const visible = getVisibleGalleryCards();
+        if (!galleryLightbox || !visible[idx]) return;
         activeGalleryIdx = idx;
-        const card = galleryCards[idx];
+        const card = visible[idx];
         const fullSrc = card.getAttribute('data-img');
         const cap = card.getAttribute('data-caption') || 'Verification Evidence';
 
         if (lightboxImg) lightboxImg.src = fullSrc;
         if (lightboxCaption) lightboxCaption.textContent = cap;
-        if (lightboxCounter) lightboxCounter.textContent = `${activeGalleryIdx + 1} / ${galleryCards.length}`;
+        if (lightboxCounter) lightboxCounter.textContent = `${activeGalleryIdx + 1} / ${visible.length}`;
 
         SoundEngine.playModalOpen();
         galleryLightbox.classList.add('is-open');
@@ -694,22 +716,30 @@ function initEditorialPortfolio() {
         document.body.style.overflow = '';
     }
 
-    galleryCards.forEach((card, idx) => {
-        card.addEventListener('click', () => openGallery(idx));
+    galleryCards.forEach((card) => {
+        card.addEventListener('click', () => {
+            const visible = getVisibleGalleryCards();
+            const vIdx = visible.indexOf(card);
+            openGallery(vIdx >= 0 ? vIdx : 0);
+        });
     });
 
     if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeGallery);
     if (lightboxPrevBtn) {
         lightboxPrevBtn.addEventListener('click', () => {
             SoundEngine.playClick();
-            const nextIdx = (activeGalleryIdx - 1 + galleryCards.length) % galleryCards.length;
+            const visible = getVisibleGalleryCards();
+            if (!visible.length) return;
+            const nextIdx = (activeGalleryIdx - 1 + visible.length) % visible.length;
             openGallery(nextIdx);
         });
     }
     if (lightboxNextBtn) {
         lightboxNextBtn.addEventListener('click', () => {
             SoundEngine.playClick();
-            const nextIdx = (activeGalleryIdx + 1) % galleryCards.length;
+            const visible = getVisibleGalleryCards();
+            if (!visible.length) return;
+            const nextIdx = (activeGalleryIdx + 1) % visible.length;
             openGallery(nextIdx);
         });
     }
@@ -1210,11 +1240,13 @@ function initEditorialPortfolio() {
         }
 
         if (galleryLightbox && galleryLightbox.classList.contains('is-open')) {
+            const visible = getVisibleGalleryCards();
+            if (!visible.length) return;
             if (e.key === 'ArrowLeft') {
-                const nextIdx = (activeGalleryIdx - 1 + galleryCards.length) % galleryCards.length;
+                const nextIdx = (activeGalleryIdx - 1 + visible.length) % visible.length;
                 openGallery(nextIdx);
             } else if (e.key === 'ArrowRight') {
-                const nextIdx = (activeGalleryIdx + 1) % galleryCards.length;
+                const nextIdx = (activeGalleryIdx + 1) % visible.length;
                 openGallery(nextIdx);
             }
         }
