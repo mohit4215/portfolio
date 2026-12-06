@@ -1,82 +1,52 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohit Agarwal — MLOps & Full-Stack Engineer | Editorial Portfolio</title>
-    
-    <!-- SEO & Primary Meta Tags -->
-    <meta name="title" content="Mohit Agarwal — MLOps & Full-Stack Engineer">
-    <meta name="description" content="Portfolio of Mohit Agarwal. Final-year IT Engineer at AKGEC specializing in MLOps architectures, multimodal RAG pipelines, and high-concurrency web systems.">
-    <meta name="keywords" content="Mohit Agarwal, MLOps, Machine Learning, Full-Stack Developer, Next.js, PyTorch, Docker, AKGEC, Portfolio">
+    <title>Mohit Agarwal — MLOps &amp; Full-Stack Systems Engineer</title>
+    <meta name="description" content="Mohit Agarwal — Final-Year B.Tech IT Student at AKGEC Ghaziabad (8.48 CGPA). Architecting end-to-end MLOps pipelines, RAG systems, and full-stack web platforms.">
+    <meta name="keywords" content="Mohit Agarwal, MLOps, Full-Stack Developer, PyTorch, Next.js, Qdrant, FastEmbed, Docker, AKGEC, Portfolio">
     <meta name="author" content="Mohit Agarwal">
-    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://mohitagarwal-portfolio.vercel.app/">
 
-    <!-- Open Graph / Facebook / LinkedIn -->
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mohitagarwal-portfolio.vercel.app/">
-    <meta property="og:title" content="Mohit Agarwal — MLOps & Full-Stack Engineer">
-    <meta property="og:description" content="Cinematic editorial portfolio showcasing MLOps pipelines, AI architectures, and full-stack systems.">
-    <meta property="og:image" content="https://mohitagarwal-portfolio.vercel.app/assets/og-image.png">
+    <meta property="og:title" content="Mohit Agarwal — MLOps &amp; Full-Stack Engineer">
+    <meta property="og:description" content="Architecting production MLOps inference pipelines, RAG engines, and high-concurrency full-stack platforms.">
+    <meta property="og:image" content="https://mohitagarwal-portfolio.vercel.app/og-image.png">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://mohitagarwal-portfolio.vercel.app/">
-    <meta property="twitter:title" content="Mohit Agarwal — MLOps & Full-Stack Engineer">
-    <meta property="twitter:description" content="Cinematic editorial portfolio showcasing MLOps pipelines, AI architectures, and full-stack systems.">
-    <meta property="twitter:image" content="https://mohitagarwal-portfolio.vercel.app/assets/og-image.png">
-
-    <!-- Favicon -->
+    <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <!-- Google Fonts: Archivo, Instrument Serif, Roboto Flex, JetBrains Mono -->
+    <!-- Google Fonts: Archivo (800/900 Neo-Brutalist Display), Space Grotesk, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800;1,900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Roboto+Flex:wdth,wght@25..151,100..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Main Editorial Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=20261129b">
+    <!-- Main Neo-Brutalist Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=20261206a">
 
     <!-- No-JS Fallback -->
     <noscript>
         <style>
             #intro-loader { display: none !important; }
             .site-main { opacity: 1 !important; transform: none !important; }
-            .reveal-item, .roles-item, .proj-slide, .timeline-card { opacity: 1 !important; transform: none !important; }
         </style>
     </noscript>
 </head>
-<body class="editorial-body is-loading" id="top">
+<body class="nb-body is-loading" id="top">
 
-    <!-- Dynamic SVG Noise Filters (Dual-Layer Atmospheric Film Grain) -->
-    <svg class="svg-defs" aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;">
-        <defs>
-            <filter id="fractalNoise" x="0%" y="0%" width="100%" height="100%">
-                <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
-                <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.07 0" />
-            </filter>
-            <filter id="coarseGrain" x="0%" y="0%" width="100%" height="100%">
-                <feTurbulence type="turbulence" baseFrequency="0.5" numOctaves="2" result="noise" />
-                <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" />
-            </filter>
-        </defs>
-    </svg>
-
-    <!-- Persistent Dual-Layer Film Grain & Radial Vignette -->
-    <div class="sb-grain" aria-hidden="true"></div>
-    <div class="sb-vignette" aria-hidden="true"></div>
-
-    <!-- Top Neon Scroll Progress Indicator -->
+    <!-- Top Scroll Progress Bar -->
     <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
 
     <!-- ==========================================
-         CINEMATIC INTRO SIGNATURE PRELOADER
+         SIGNATURE INTRO PRELOADER
          ========================================== -->
     <div id="intro-loader" class="intro-loader" aria-hidden="true">
         <div class="loader-content">
-            <svg class="loader-signature" viewBox="0 0 600 200" fill="none" stroke="#d8b65a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <!-- Signature Paths drawing 'Mohit Agarwal' -->
+            <svg class="loader-signature" viewBox="0 0 600 200" fill="none" stroke="#FF4B91" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <path class="sig-path sig-1" d="M 60 140 C 60 70, 75 30, 95 30 C 115 30, 110 135, 125 135 C 135 135, 140 85, 155 85 C 170 85, 165 140, 185 140" />
                 <path class="sig-path sig-2" d="M 185 110 C 200 95, 215 95, 225 110 C 235 125, 225 140, 240 140" />
                 <path class="sig-path sig-3" d="M 245 60 L 245 140 C 245 140, 255 105, 275 105 C 295 105, 285 140, 305 140" />
@@ -86,50 +56,45 @@
                 <path class="sig-path sig-7" d="M 465 110 C 475 95, 495 95, 495 115 C 495 135, 475 140, 465 125 C 460 115, 465 95, 485 95 L 495 140 C 495 160, 480 170, 465 165" />
                 <path class="sig-path sig-8" d="M 505 140 C 515 90, 525 90, 535 140 C 545 140, 550 110, 560 110 C 570 110, 575 140, 585 140" />
             </svg>
-            <div class="loader-tag">MOHIT AGARWAL · DOSSIER 2026</div>
+            <div class="loader-tag">MOHIT AGARWAL · PORTFOLIO 2026</div>
             <div class="loader-skip-hint">[ CLICK OR ESC TO ENTER ]</div>
         </div>
     </div>
 
     <!-- ==========================================
-         FIXED TOP NAVIGATION
+         FIXED TOP NAVIGATION (FIGMA NEO-BRUTALIST)
          ========================================== -->
     <header class="site-nav" id="site-nav">
         <div class="nav-inner">
-            <!-- Brand Logo -->
             <a href="#top" class="nav-logo" aria-label="Mohit Agarwal Homepage">
-                <span class="logo-mark" aria-hidden="true"></span>
-                <span class="logo-first">Mohit</span>
-                <span class="logo-last">Agarwal</span>
+                <span class="logo-dot" aria-hidden="true"></span>
+                <span class="logo-name">MOHIT AGARWAL</span>
             </a>
 
-            <!-- Desktop Direct Navigation -->
             <nav class="nav-desktop-links" aria-label="Primary Navigation">
-                <a href="#roles" class="nav-pill-link">Capabilities</a>
-                <a href="#projects" class="nav-pill-link">Projects</a>
-                <a href="#experience" class="nav-pill-link">Experience</a>
-                <a href="#achievements" class="nav-pill-link">Milestones</a>
-                <a href="#gallery" class="nav-pill-link">Gallery</a>
+                <a href="#about" class="nav-link-item">ABOUT</a>
+                <a href="#roles" class="nav-link-item">EXPERTISE</a>
+                <a href="#projects" class="nav-link-item">WORK</a>
+                <a href="#experience" class="nav-link-item">TIMELINE</a>
+                <a href="#gallery" class="nav-link-item">GALLERY</a>
             </nav>
 
-            <!-- Right Actions: Command Palette, Contact & Mobile Menu -->
             <div class="nav-actions">
-                <button type="button" class="nav-cmd-btn" id="cmd-palette-btn" aria-label="Open Command Palette (Ctrl+K)" title="Quick Command Palette (Ctrl+K)">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button type="button" class="nav-cmd-btn" id="cmd-palette-btn" aria-label="Open Command Palette (Ctrl+K)" title="Quick Search (Ctrl+K)">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <span class="nav-cmd-label">Search</span>
                     <kbd class="nav-cmd-kbd">⌘K</kbd>
                 </button>
-                <a href="#contact" class="nav-chat-link">
-                    <span>Contact</span>
-                    <span class="chat-arrow">→</span>
+                <a href="#contact" class="nav-say-hello-btn">
+                    <span>SAY HELLO</span>
+                    <span aria-hidden="true">↗</span>
                 </a>
                 <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="menu-overlay">
                     <span class="menu-icon-bars" aria-hidden="true">
-                        <span class="menu-bar bar-top"></span>
-                        <span class="menu-bar bar-bot"></span>
+                        <span class="menu-bar"></span>
+                        <span class="menu-bar"></span>
                     </span>
                 </button>
             </div>
@@ -137,48 +102,27 @@
     </header>
 
     <!-- ==========================================
-         FULL-SCREEN PARCHMENT MENU OVERLAY
+         FULL-SCREEN MOBILE / QUICK MENU OVERLAY
          ========================================== -->
     <div class="menu-overlay" id="menu-overlay" aria-hidden="true" inert>
         <div class="menu-backdrop" id="menu-backdrop"></div>
         <div class="menu-container">
             <div class="menu-header">
-                <span class="menu-header-tag">00 — NAVIGATION ARCHIVE</span>
+                <span class="menu-header-tag">NAVIGATION</span>
                 <button type="button" class="menu-close-btn" id="menu-close-btn" aria-label="Close Navigation Menu">
                     <span>CLOSE</span>
-                    <span class="menu-close-cross">✕</span>
+                    <span>✕</span>
                 </button>
             </div>
 
             <nav class="menu-nav-list" id="menu-nav-list">
-                <a href="#top" class="menu-link" data-index="0">
-                    <span class="menu-link-num">01</span>
-                    <span class="menu-link-text">HOME</span>
-                </a>
-                <a href="#roles" class="menu-link" data-index="1">
-                    <span class="menu-link-num">02</span>
-                    <span class="menu-link-text">ROLES</span>
-                </a>
-                <a href="#projects" class="menu-link" data-index="2">
-                    <span class="menu-link-num">03</span>
-                    <span class="menu-link-text">PROJECTS</span>
-                </a>
-                <a href="#experience" class="menu-link" data-index="3">
-                    <span class="menu-link-num">04</span>
-                    <span class="menu-link-text">EXPERIENCE</span>
-                </a>
-                <a href="#achievements" class="menu-link" data-index="4">
-                    <span class="menu-link-num">05</span>
-                    <span class="menu-link-text">ACHIEVEMENTS</span>
-                </a>
-                <a href="#gallery" class="menu-link" data-index="5">
-                    <span class="menu-link-num">06</span>
-                    <span class="menu-link-text">GALLERY</span>
-                </a>
-                <a href="#contact" class="menu-link" data-index="6">
-                    <span class="menu-link-num">07</span>
-                    <span class="menu-link-text">CONTACT</span>
-                </a>
+                <a href="#top" class="menu-link"><span class="menu-link-num">01</span><span class="menu-link-text">HOME</span></a>
+                <a href="#about" class="menu-link"><span class="menu-link-num">02</span><span class="menu-link-text">ABOUT</span></a>
+                <a href="#roles" class="menu-link"><span class="menu-link-num">03</span><span class="menu-link-text">EXPERTISE</span></a>
+                <a href="#projects" class="menu-link"><span class="menu-link-num">04</span><span class="menu-link-text">SELECTED WORK</span></a>
+                <a href="#experience" class="menu-link"><span class="menu-link-num">05</span><span class="menu-link-text">TIMELINE</span></a>
+                <a href="#gallery" class="menu-link"><span class="menu-link-num">06</span><span class="menu-link-text">CERTIFICATES &amp; GALLERY</span></a>
+                <a href="#contact" class="menu-link"><span class="menu-link-num">07</span><span class="menu-link-text">CONTACT</span></a>
             </nav>
 
             <div class="menu-footer">
@@ -187,192 +131,163 @@
                     <a href="mailto:mohitagarwal4215@gmail.com" class="menu-contact-email">mohitagarwal4215@gmail.com</a>
                 </div>
                 <div class="menu-footer-col">
-                    <span class="menu-footer-label">SOCIAL REPOSITORIES</span>
+                    <span class="menu-footer-label">LINKS</span>
                     <div class="menu-social-links">
                         <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                         <a href="https://www.linkedin.com/in/mohit-agarwal-48b59a259/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                        <a href="https://instagram.com/madhavhumohitkrluga" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-                        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" download="Mohit_Agarwal_Resume.pdf">Resume (PDF) ↗</a>
+                        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" download="Mohit_Agarwal_Resume.pdf">Resume ↗</a>
                     </div>
-                </div>
-                <div class="menu-footer-col menu-status-col">
-                    <span class="menu-status-badge">
-                        <span class="menu-status-dot"></span>
-                        <span>OPEN TO 2026 ROLES</span>
-                    </span>
-                    <span class="menu-sub-text">B.Tech IT · AKGEC Ghaziabad · CGPA 8.48</span>
                 </div>
             </div>
         </div>
     </div>
 
     <!-- ==========================================
-         FIXED BOTTOM SCROLL CUE
-         ========================================== -->
-    <a href="#roles" class="hero-scroll-cue" id="hero-scroll-cue" aria-label="Scroll to content">
-        <span class="cue-dot"></span>
-        <span class="cue-line">
-            <span class="cue-drop"></span>
-        </span>
-        <span class="cue-label" id="cue-label">SCROLL</span>
-    </a>
-
-    <!-- ==========================================
-         MAIN EDITORIAL DOSSIER FLOW
+         MAIN CONTENT FLOW
          ========================================== -->
     <main class="site-main" id="site-main">
 
-        <!-- ==================== SECTION 1: SPLIT ARCHITECTURAL HERO ==================== -->
+        <!-- ==================== HERO SECTION (WARM CREAM + HOT PINK PORTRAIT) ==================== -->
         <section class="hero-section" id="hero-section">
-            <div class="hero-container">
-                <div class="hero-split-grid">
-                    <!-- Left: Identity, Headline & Actions -->
-                    <div class="hero-copy-col">
-                        <div class="hero-status-badge">
-                            <span class="status-pulse" aria-hidden="true"></span>
-                            <span>AVAILABLE FOR 2026 ROLES · GHAZIABAD / REMOTE</span>
-                        </div>
-
-                        <h1 class="hero-headline">
-                            Engineering <span class="hero-serif-accent">intelligent</span> MLOps &amp; full-stack systems.
-                        </h1>
-
-                        <p class="hero-bio-text">
-                            Final-year IT Engineer at <strong>AKGEC Ghaziabad</strong>. I design end-to-end inference pipelines, sub-50ms vector retrieval architectures, and high-concurrency web platforms.
-                        </p>
-
-                        <div class="hero-stats-row">
-                            <span class="hero-stat-pill"><strong>8.48</strong> CGPA</span>
-                            <span class="hero-stat-pill"><strong>15,420+</strong> Assets Indexed</span>
-                            <span class="hero-stat-pill"><strong>IIT Delhi &amp; SIH</strong> Qualifier</span>
-                        </div>
-
-                        <div class="hero-cta-group">
-                            <a href="#projects" class="dossier-btn dossier-btn-primary">
-                                <span>EXPLORE WORK</span>
-                                <span aria-hidden="true">↓</span>
-                            </a>
-                            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="dossier-btn dossier-btn-secondary" download="Mohit_Agarwal_Resume.pdf">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                                <span>RESUME</span>
-                            </a>
-                            <button type="button" class="dossier-btn dossier-btn-ghost" id="hero-copy-email-btn" title="Copy mohitagarwal4215@gmail.com">
-                                <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                                <span id="hero-copy-email-text">COPY EMAIL</span>
-                            </button>
-                            <button type="button" class="dossier-btn dossier-btn-ghost" id="hero-recruiter-btn">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                                <span>RECRUITER BRIEF</span>
-                            </button>
-                        </div>
+            <div class="section-inner hero-grid">
+                <!-- Left Copy -->
+                <div class="hero-copy-col">
+                    <div class="eyebrow-row">
+                        <span class="pink-dot" aria-hidden="true"></span>
+                        <span class="eyebrow-text">OPEN TO 2026 MLOPS &amp; FULL-STACK ROLES</span>
                     </div>
 
-                    <!-- Right: Interactive System Architecture Console -->
-                    <div class="hero-console-col">
-                        <div class="arch-console" id="hero-arch-console">
-                            <div class="arch-console-topbar">
-                                <div class="console-dots">
-                                    <span class="mock-dot dot-r"></span>
-                                    <span class="mock-dot dot-y"></span>
-                                    <span class="mock-dot dot-g"></span>
-                                </div>
-                                <span class="arch-console-title">mohit.systems // architecture-console</span>
-                                <span class="console-status status-online">● LIVE</span>
-                            </div>
+                    <h1 class="hero-headline">
+                        BUILDING<br>
+                        SYSTEMS WITH<br>
+                        <span class="hl-pink">LOGIC &amp;</span><br>
+                        PRECISION.
+                    </h1>
 
-                            <div class="arch-mode-tabs" role="tablist" aria-label="Architecture Focus Mode">
-                                <button type="button" class="arch-tab-btn is-active" data-arch-mode="mlops" role="tab" aria-selected="true">01 · MLOps &amp; RAG</button>
-                                <button type="button" class="arch-tab-btn" data-arch-mode="fullstack" role="tab" aria-selected="false">02 · Full-Stack</button>
-                                <button type="button" class="arch-tab-btn" data-arch-mode="beyond" role="tab" aria-selected="false">03 · Beyond Code</button>
-                            </div>
+                    <p class="hero-bio">
+                        I’m Mohit Agarwal — a final-year IT Engineer at <strong>AKGEC Ghaziabad</strong> (8.48 CGPA) shaping reliable MLOps pipelines, RAG engines, and full-stack web platforms.
+                    </p>
 
-                            <div class="arch-console-screen" id="arch-console-screen">
-                                <!-- Populated/switched dynamically, defaults to MLOps & RAG -->
-                                <div class="arch-pipeline-flow">
-                                    <div class="pipeline-node">
-                                        <span class="node-tag">INGEST</span>
-                                        <span class="node-name">PyTorch + OpenCV</span>
-                                        <span class="node-meta">15,420+ assets</span>
-                                    </div>
-                                    <span class="pipeline-arrow" aria-hidden="true">→</span>
-                                    <div class="pipeline-node node-accent">
-                                        <span class="node-tag">EMBED</span>
-                                        <span class="node-name">FastEmbed 512d</span>
-                                        <span class="node-meta">Batch workers</span>
-                                    </div>
-                                    <span class="pipeline-arrow" aria-hidden="true">→</span>
-                                    <div class="pipeline-node">
-                                        <span class="node-tag">RETRIEVE</span>
-                                        <span class="node-name">Qdrant Vector DB</span>
-                                        <span class="node-meta">&lt; 38ms p95</span>
-                                    </div>
-                                </div>
+                    <div class="hero-cta-row">
+                        <a href="#projects" class="nb-btn nb-btn-dark">
+                            <span>EXPLORE WORK</span>
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="nb-btn nb-btn-outline" download="Mohit_Agarwal_Resume.pdf">
+                            <span>RESUME</span>
+                            <span aria-hidden="true">↓</span>
+                        </a>
+                        <button type="button" class="nb-btn nb-btn-outline" id="hero-copy-email-btn" title="Copy mohitagarwal4215@gmail.com">
+                            <span id="hero-copy-email-text">COPY EMAIL</span>
+                        </button>
+                        <button type="button" class="nb-btn nb-btn-pink" id="hero-recruiter-btn">
+                            <span>RECRUITER BRIEF</span>
+                            <span aria-hidden="true">⚡</span>
+                        </button>
+                    </div>
+                </div>
 
-                                <div class="arch-metrics-strip">
-                                    <div class="arch-metric">
-                                        <span class="am-label">INFERENCE P95</span>
-                                        <span class="am-val text-cyan">&lt; 38ms</span>
-                                    </div>
-                                    <div class="arch-metric">
-                                        <span class="am-label">CONTAINERIZED</span>
-                                        <span class="am-val">Docker · K8s</span>
-                                    </div>
-                                    <div class="arch-metric">
-                                        <span class="am-label">LEADERSHIP</span>
-                                        <span class="am-val text-gold">SoS Lead · Omnikon</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="arch-console-footer">
-                                <span class="console-stamp">PRESS ⌘K FOR COMMAND PALETTE</span>
-                                <button type="button" class="console-reel-btn" id="hero-showreel-btn">
-                                    <span aria-hidden="true">▶</span>
-                                    <span>HIGHLIGHTS</span>
-                                </button>
-                            </div>
+                <!-- Right Cutout Portrait Card -->
+                <div class="hero-portrait-col">
+                    <div class="hero-portrait-card">
+                        <img src="assets/hero-portrait.webp" alt="Mohit Agarwal Portrait" class="hero-portrait-img">
+                        <div class="portrait-pill-badge">
+                            <span class="pink-dot" aria-hidden="true"></span>
+                            <span>MLOPS</span>
+                            <span>•</span>
+                            <span>FULL-STACK</span>
+                            <span>•</span>
+                            <span>AI SYSTEMS</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SECTION 2: CAPABILITIES MATRIX ==================== -->
-        <section class="roles-section" id="roles">
-            <div class="roles-container">
-                <div class="section-header-block">
-                    <div class="section-eyebrow">
-                        <span class="eyebrow-num">02</span>
-                        <span class="eyebrow-title">CAPABILITIES &amp; ENGINEERING MATRIX</span>
-                    </div>
-                    <h2 class="section-display-title">Core disciplines built for <span class="serif-italic">production</span> scale.</h2>
-                </div>
+        <!-- ==================== MARQUEE TICKER 1 (HOT PINK) ==================== -->
+        <div class="marquee-band marquee-pink" aria-hidden="true">
+            <div class="marquee-track">
+                <span>MLOPS PIPELINES + FULL-STACK SYSTEMS + MULTIMODAL RAG + COMPUTER VISION + PRODUCTION AI +&nbsp;</span>
+                <span>MLOPS PIPELINES + FULL-STACK SYSTEMS + MULTIMODAL RAG + COMPUTER VISION + PRODUCTION AI +&nbsp;</span>
+                <span>MLOPS PIPELINES + FULL-STACK SYSTEMS + MULTIMODAL RAG + COMPUTER VISION + PRODUCTION AI +&nbsp;</span>
+            </div>
+        </div>
 
-                <!-- 4-Card Interactive Spotlight Bento Grid -->
-                <div class="capabilities-grid" id="capabilities-grid">
-                    <article class="cap-card spotlight-card" data-role="mlops">
-                        <div class="cap-card-top">
-                            <span class="cap-index">01 / MLOPS</span>
-                            <span class="cap-metric-badge">15k+ ASSETS</span>
+        <!-- ==================== SECTION 01: A LITTLE HELLO (CREAM) ==================== -->
+        <section class="about-section" id="about">
+            <div class="section-inner">
+                <div class="section-tag">01 / A LITTLE HELLO</div>
+
+                <div class="about-split">
+                    <div class="about-main">
+                        <h2 class="section-headline">
+                            CURIOUS BY<br>
+                            DEFAULT.<br>
+                            <span class="hl-pink">INTENTIONAL</span><br>
+                            BY DESIGN.
+                        </h2>
+                        <p class="about-lead">
+                            From processing <strong>15,420+ high-resolution assets</strong> with FastEmbed &amp; Qdrant under 38ms to launching university-wide portals and qualifying at <strong>IIT Delhi &amp; Smart India Hackathon</strong> — I care deeply about software that feels fast, clean, and dependable.
+                        </p>
+                        <div class="about-pills">
+                            <span class="nb-tag-pill">MLOPS ENGINEER</span>
+                            <span class="nb-tag-pill">FULL-STACK DEV</span>
+                            <span class="nb-tag-pill">RAG ARCHITECT</span>
+                            <span class="nb-tag-pill">SIH QUALIFIER</span>
+                            <span class="nb-tag-pill">FLUTE &amp; POWERLIFTING</span>
                         </div>
-                        <h3 class="cap-title">MLOps &amp; Inference Pipelines</h3>
-                        <p class="cap-desc">Containerized model serving, batch embedding workers, and reproducible training workflows built for high throughput and low latency.</p>
-                        <div class="cap-stack">
+                    </div>
+
+                    <div class="about-sticker-col">
+                        <button type="button" class="smile-sticker" id="hero-showreel-btn" aria-label="Open Engineering Highlights">
+                            <span class="sticker-top">8.48 CGPA</span>
+                            <span class="sticker-mid">15K+</span>
+                            <span class="sticker-bot">HIGHLIGHTS ↗</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 02: WHAT I DO (HOT PINK + TILTED CARDS) ==================== -->
+        <section class="lanes-section" id="roles">
+            <div class="section-inner">
+                <div class="section-tag tag-on-pink">02 / WHAT I DO</div>
+                <h2 class="section-headline headline-on-pink">
+                    THREE LANES.<br>
+                    ONE PLAYGROUND.
+                </h2>
+
+                <div class="lanes-grid">
+                    <!-- Lane 1: Cream -->
+                    <article class="lane-card lane-cream tilt-left">
+                        <div class="lane-top">
+                            <span class="lane-num">01</span>
+                            <span class="lane-badge">15K+ ASSETS · &lt;38MS</span>
+                        </div>
+                        <h3 class="lane-title">MLOPS &amp;<br>AI PIPELINES</h3>
+                        <p class="lane-desc">
+                            Containerized PyTorch inference workers, FastEmbed batch embeddings, and sub-50ms Qdrant vector retrieval built for scale.
+                        </p>
+                        <div class="lane-tags">
                             <span>PyTorch</span>
                             <span>Docker</span>
-                            <span>Kubernetes</span>
+                            <span>Qdrant</span>
                             <span>FastEmbed</span>
                         </div>
                     </article>
 
-                    <article class="cap-card spotlight-card" data-role="fullstack">
-                        <div class="cap-card-top">
-                            <span class="cap-index">02 / FULL-STACK</span>
-                            <span class="cap-metric-badge">&lt; 45ms P95</span>
+                    <!-- Lane 2: Lime -->
+                    <article class="lane-card lane-lime tilt-none">
+                        <div class="lane-top">
+                            <span class="lane-num">02</span>
+                            <span class="lane-badge">PRODUCTION WEB</span>
                         </div>
-                        <h3 class="cap-title">Full-Stack Systems Architecture</h3>
-                        <p class="cap-desc">High-concurrency web platforms, headless CMS ecosystems, and type-safe APIs powering institutional portals and live campus events.</p>
-                        <div class="cap-stack">
+                        <h3 class="lane-title">FULL-STACK<br>SYSTEMS</h3>
+                        <p class="lane-desc">
+                            High-concurrency Next.js platforms, Payload CMS workflows, FastAPI backends, and PostgreSQL architectures built for real users.
+                        </p>
+                        <div class="lane-tags">
                             <span>Next.js 14</span>
                             <span>Payload CMS</span>
                             <span>TypeScript</span>
@@ -380,579 +295,427 @@
                         </div>
                     </article>
 
-                    <article class="cap-card spotlight-card" data-role="rag">
-                        <div class="cap-card-top">
-                            <span class="cap-index">03 / AI &amp; RAG</span>
-                            <span class="cap-metric-badge">&lt; 38ms LOOKUP</span>
+                    <!-- Lane 3: Sky Blue -->
+                    <article class="lane-card lane-blue tilt-right">
+                        <div class="lane-top">
+                            <span class="lane-num">03</span>
+                            <span class="lane-badge">IIT DELHI R2</span>
                         </div>
-                        <h3 class="cap-title">Multimodal RAG &amp; Agents</h3>
-                        <p class="cap-desc">Semantic vector retrieval engines, syllabus Q&amp;A assistants, and structured LLM orchestration over domain-specific knowledge bases.</p>
-                        <div class="cap-stack">
-                            <span>Qdrant</span>
-                            <span>LangChain</span>
-                            <span>Gemini API</span>
-                            <span>FastAPI</span>
-                        </div>
-                    </article>
-
-                    <article class="cap-card spotlight-card" data-role="vision">
-                        <div class="cap-card-top">
-                            <span class="cap-index">04 / VISION &amp; EDGE</span>
-                            <span class="cap-metric-badge">IIT DELHI R2</span>
-                        </div>
-                        <h3 class="cap-title">Real-Time Vision &amp; Heuristics</h3>
-                        <p class="cap-desc">Live computer vision telemetry, heuristic route optimization, and low-jitter WebSocket synchronization for collaborative environments.</p>
-                        <div class="cap-stack">
+                        <h3 class="lane-title">REAL-TIME<br>VISION &amp; EDGE</h3>
+                        <p class="lane-desc">
+                            OpenCV telemetry, YOLOv8 object detection, heuristic optimization algorithms, and WebSocket-synchronized collaborative rooms.
+                        </p>
+                        <div class="lane-tags">
                             <span>OpenCV</span>
                             <span>YOLOv8</span>
                             <span>WebSockets</span>
-                            <span>Optimization</span>
+                            <span>Heuristics</span>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SECTION 3: FEATURED WORKS (FILTERABLE SHOWCASE) ==================== -->
+        <!-- ==================== MARQUEE TICKER 2 (DARK ESPRESSO) ==================== -->
+        <div class="marquee-band marquee-dark" aria-hidden="true">
+            <div class="marquee-track">
+                <span>SELECTED WORK ✦ BUILT WITH CARE ✦ SHIPPED TO PRODUCTION ✦&nbsp;</span>
+                <span>SELECTED WORK ✦ BUILT WITH CARE ✦ SHIPPED TO PRODUCTION ✦&nbsp;</span>
+                <span>SELECTED WORK ✦ BUILT WITH CARE ✦ SHIPPED TO PRODUCTION ✦&nbsp;</span>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION 03: SELECTED WORK (2-COL BENTO GRID) ==================== -->
         <section class="projects-section" id="projects">
-            <div class="projects-container">
-                <div class="projects-header-row">
+            <div class="section-inner">
+                <div class="section-header-flex">
                     <div>
-                        <div class="section-eyebrow">
-                            <span class="eyebrow-num">03</span>
-                            <span class="eyebrow-title">SELECTED CASE STUDIES</span>
-                        </div>
-                        <h2 class="section-display-title">Systems &amp; <span class="serif-italic">Shipped</span> Work.</h2>
+                        <div class="section-tag">03 / SELECTED WORKS</div>
+                        <h2 class="section-headline">
+                            PROJECTS THAT<br>
+                            STAYED WITH ME.
+                        </h2>
                     </div>
 
-                    <!-- Interactive Category Filters -->
                     <div class="filter-bar" id="project-filter-bar" role="group" aria-label="Filter projects by category">
-                        <button type="button" class="filter-pill is-active" data-filter="all">All (6)</button>
-                        <button type="button" class="filter-pill" data-filter="ai">AI &amp; MLOps</button>
-                        <button type="button" class="filter-pill" data-filter="fullstack">Full-Stack</button>
-                        <button type="button" class="filter-pill" data-filter="hackathon">Hackathons</button>
+                        <button type="button" class="filter-pill is-active" data-filter="all">ALL (6)</button>
+                        <button type="button" class="filter-pill" data-filter="ai">AI &amp; MLOPS</button>
+                        <button type="button" class="filter-pill" data-filter="fullstack">FULL-STACK</button>
+                        <button type="button" class="filter-pill" data-filter="hackathon">HACKATHONS</button>
                     </div>
                 </div>
 
-                <div class="projects-flow">
-                    <!-- PROJECT 1: AKG University Web Portal (Full-Width Hero Slide) -->
-                    <article class="proj-slide proj-slide--big" data-project="akg-portal" data-category="fullstack">
-                        <div class="proj-info">
-                            <div class="proj-info-header">
-                                <span class="proj-category">01 / FULL-STACK UNIVERSITY PLATFORM</span>
-                                <h3 class="proj-name">AKG University Web Portal</h3>
-                            </div>
-                            <p class="proj-desc">
-                                Engineered a scalable, full-stack university content management portal using Next.js and Payload CMS. Built to streamline academic announcements, faculty portals, and high-volume departmental publishing across AKGEC.
-                            </p>
-                            <div class="proj-tags">
-                                <span>Next.js 14</span>
-                                <span>Payload CMS</span>
-                                <span>TypeScript</span>
-                                <span>Tailwind CSS</span>
-                                <span>PostgreSQL</span>
-                            </div>
-                            <div class="proj-links">
-                                <button type="button" class="proj-action-btn project-case-btn" data-project="akg-portal">CASE STUDY ↗</button>
-                                <a href="mailto:mohitagarwal4215@gmail.com?subject=Inquiry%20regarding%20AKG%20Portal" class="proj-action-btn proj-btn-outline">CONTACT REGARDING CODE ↗</a>
+                <div class="projects-bento-grid">
+                    <!-- PROJECT 1: AKG University Web Portal -->
+                    <article class="proj-card" data-project="akg-portal" data-category="fullstack">
+                        <div class="proj-visual-box visual-pink">
+                            <span class="proj-num-pill">01 / 06</span>
+                            <span class="proj-status-chip">200 OK · PRODUCTION</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono">akgec.ac.in</span>
+                                <h4 class="pv-big">AKGEC<br>PORTAL</h4>
                             </div>
                         </div>
-
-                        <div class="proj-preview-pane">
-                            <div class="preview-console-header">
-                                <div class="console-dots">
-                                    <span class="mock-dot dot-r"></span>
-                                    <span class="mock-dot dot-y"></span>
-                                    <span class="mock-dot dot-g"></span>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">FULL-STACK • NEXT.JS &amp; PAYLOAD CMS</span>
+                            <h3 class="proj-card-title">AKG University Web Portal</h3>
+                            <p class="proj-card-desc">Scalable university CMS portal built with Next.js 14 and Payload CMS for academic announcements, faculty portals, and departmental publishing.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
+                                    <span>Next.js 14</span>
+                                    <span>Payload CMS</span>
+                                    <span>TypeScript</span>
                                 </div>
-                                <span class="console-host">akgec.ac.in · University Web Portal</span>
-                                <span class="console-status status-online">● 200 OK</span>
-                            </div>
-                            <div class="preview-console-body">
-                                <div class="telemetry-grid">
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">FRAMEWORK</span>
-                                        <span class="telemetry-val">Next.js 14 App Router</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">CMS ENGINE</span>
-                                        <span class="telemetry-val">Payload CMS Headless</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">DATABASE</span>
-                                        <span class="telemetry-val">PostgreSQL Managed</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">P95 LATENCY</span>
-                                        <span class="telemetry-val val-highlight">&lt; 45ms Verified</span>
-                                    </div>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="akg-portal" aria-label="View AKG University Portal Case Study">↗</button>
                                 </div>
-                                <div class="console-code-snippet">
-                                    <span class="code-line"><span class="code-kw">export default async function</span> <span class="code-fn">PortalLayout</span>() {</span>
-                                    <span class="code-line code-indent"><span class="code-kw">const</span> payload = <span class="code-kw">await</span> getPayloadHMR({ config });</span>
-                                    <span class="code-line code-indent"><span class="code-kw">return</span> &lt;<span class="code-fn">AcademicEcosystem</span> cms={payload} /&gt;;</span>
-                                    <span class="code-line">}</span>
-                                </div>
-                            </div>
-                            <div class="preview-console-footer">
-                                <span class="console-stamp">[ PRODUCTION DEPLOYMENT ACTIVE ]</span>
-                                <span class="console-ver">BUILD 2.4.0</span>
                             </div>
                         </div>
                     </article>
 
-                    <!-- ROW 2: Staggered 2-Column Grid (Waste-Routing + StudyPartner) -->
-                    <div class="proj-row">
-                        <!-- PROJECT 2: Predictive Waste-Routing (IIT Delhi) -->
-                        <article class="proj-slide proj-slide--half" data-project="waste-routing" data-category="ai hackathon">
-                            <div class="proj-preview-pane">
-                                <div class="preview-console-header">
-                                    <div class="console-dots">
-                                        <span class="mock-dot dot-r"></span>
-                                        <span class="mock-dot dot-y"></span>
-                                        <span class="mock-dot dot-g"></span>
-                                    </div>
-                                    <span class="console-host">IIT-DELHI // WASTECHAKRA-2026</span>
-                                    <span class="console-status status-gold">● QUALIFIER</span>
-                                </div>
-                                <div class="preview-console-body preview-compact">
-                                    <div class="telemetry-badge-card">
-                                        <div class="t-badge-head">
-                                            <span class="t-badge-tag">HEURISTIC ROUTE OPTIMIZATION</span>
-                                            <span class="t-badge-metric">-28% CO₂</span>
-                                        </div>
-                                        <div class="t-badge-stats">
-                                            <span>TELEMETRY: OPENCV REAL-TIME SENSOR FEED</span>
-                                            <span>ALGORITHM: HEURISTIC TSP DISPATCH</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="preview-console-footer">
-                                    <span class="console-stamp">[ ROUND 2 QUALIFIED · IIT DELHI ]</span>
-                                </div>
+                    <!-- PROJECT 2: Predictive Waste-Routing -->
+                    <article class="proj-card" data-project="waste-routing" data-category="ai hackathon">
+                        <div class="proj-visual-box visual-lime">
+                            <span class="proj-num-pill">02 / 06</span>
+                            <span class="proj-status-chip">IIT DELHI · ROUND 2</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono">WASTECHAKRA 2026</span>
+                                <h4 class="pv-big">-28%<br>CO₂ ROUTE</h4>
                             </div>
-
-                            <div class="proj-info">
-                                <div class="proj-info-header">
-                                    <span class="proj-category">02 / AI & SUSTAINABILITY MLOPS</span>
-                                    <h3 class="proj-name">Predictive Waste-Routing Engine</h3>
-                                </div>
-                                <p class="proj-desc">
-                                    Designed an intelligent route-prediction and capacity-allocation engine for WasteChakra 2026 at IIT Delhi. Leveraged OpenCV bin telemetry and heuristics to minimize municipal carbon footprints.
-                                </p>
-                                <div class="proj-tags">
+                        </div>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">AI &amp; SUSTAINABILITY • IIT DELHI QUALIFIER</span>
+                            <h3 class="proj-card-title">Predictive Waste-Routing Engine</h3>
+                            <p class="proj-card-desc">Intelligent route-prediction and capacity-allocation engine leveraging OpenCV bin telemetry and TSP heuristics to cut municipal carbon footprints.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
                                     <span>Python</span>
-                                    <span>MLOps</span>
                                     <span>OpenCV</span>
-                                    <span>Fleet Optimization</span>
+                                    <span>MLOps</span>
                                 </div>
-                                <div class="proj-links">
-                                    <button type="button" class="proj-action-btn project-case-btn" data-project="waste-routing">CASE STUDY ↗</button>
-                                    <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer" class="proj-action-btn proj-btn-outline">GITHUB ↗</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- PROJECT 3: StudyPartner -->
-                        <article class="proj-slide proj-slide--half" data-project="study-partner" data-category="ai fullstack">
-                            <div class="proj-preview-pane">
-                                <div class="preview-console-header">
-                                    <div class="console-dots">
-                                        <span class="mock-dot dot-r"></span>
-                                        <span class="mock-dot dot-y"></span>
-                                        <span class="mock-dot dot-g"></span>
-                                    </div>
-                                    <span class="console-host">studypartner.ai · WS Core</span>
-                                    <span class="console-status status-online">● ACTIVE</span>
-                                </div>
-                                <div class="preview-console-body preview-compact">
-                                    <div class="telemetry-badge-card">
-                                        <div class="t-badge-head">
-                                            <span class="t-badge-tag">WEBSOCKET AUDIO &amp; FOCUS HUB</span>
-                                            <span class="t-badge-metric">&lt; 15ms</span>
-                                        </div>
-                                        <div class="t-badge-stats">
-                                            <span>LLM ENGINE: GEMINI 1.5 PRO API</span>
-                                            <span>SYNC PROTOCOL: LOW-JITTER WEBSOCKET</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="preview-console-footer">
-                                    <span class="console-stamp">[ REAL-TIME COLLABORATIVE EDTECH ]</span>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="waste-routing" aria-label="View Waste-Routing Case Study">↗</button>
                                 </div>
                             </div>
+                        </div>
+                    </article>
 
-                            <div class="proj-info">
-                                <div class="proj-info-header">
-                                    <span class="proj-category">03 / EDTECH & AI ACCELERATION</span>
-                                    <h3 class="proj-name">StudyPartner Focus Platform</h3>
-                                </div>
-                                <p class="proj-desc">
-                                    Engineered an LLM-assisted collaborative learning hub for university students. Features WebSocket-powered synchronized focus rooms, real-time audio rooms, and structured syllabus Q&A with Gemini API.
-                                </p>
-                                <div class="proj-tags">
+                    <!-- PROJECT 3: StudyPartner -->
+                    <article class="proj-card" data-project="study-partner" data-category="ai fullstack">
+                        <div class="proj-visual-box visual-blue">
+                            <span class="proj-num-pill">03 / 06</span>
+                            <span class="proj-status-chip">&lt; 15MS WEBSOCKET</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono">studypartner.ai</span>
+                                <h4 class="pv-big">FOCUS<br>ROOMS</h4>
+                            </div>
+                        </div>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">EDTECH &amp; AI • FASTAPI &amp; GEMINI</span>
+                            <h3 class="proj-card-title">StudyPartner Focus Platform</h3>
+                            <p class="proj-card-desc">LLM-assisted collaborative study hub with WebSocket-synced focus rooms, live audio sessions, and syllabus Q&amp;A powered by Gemini API.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
                                     <span>FastAPI</span>
                                     <span>WebSockets</span>
                                     <span>PostgreSQL</span>
-                                    <span>Gemini API</span>
                                 </div>
-                                <div class="proj-links">
-                                    <button type="button" class="proj-action-btn project-case-btn" data-project="study-partner">CASE STUDY ↗</button>
-                                    <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer" class="proj-action-btn proj-btn-outline">GITHUB ↗</a>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="study-partner" aria-label="View StudyPartner Case Study">↗</button>
                                 </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- PROJECT 4: Sutram (SIH Internal Qualifier - Full Width Slide) -->
-                    <article class="proj-slide proj-slide--big" data-project="sutram" data-category="hackathon">
-                        <div class="proj-info">
-                            <div class="proj-info-header">
-                                <span class="proj-category">04 / NATIONAL HACKATHON PROTOTYPE</span>
-                                <h3 class="proj-name">Sutram — Algorithmic Problem Solver</h3>
-                            </div>
-                            <p class="proj-desc">
-                                Qualified the rigorous internal rounds of the Smart India Hackathon (SIH) with 'Sutram', formulating an architectural solution for national Problem Statement 168. Focused on modular algorithms and scalable state machines.
-                            </p>
-                            <div class="proj-tags">
-                                <span>Algorithmic Architecture</span>
-                                <span>SIH Qualifier</span>
-                                <span>System Prototyping</span>
-                                <span>Data Modeling</span>
-                                <span>Python</span>
-                            </div>
-                            <div class="proj-links">
-                                <button type="button" class="proj-action-btn project-case-btn" data-project="sutram">CASE STUDY ↗</button>
-                                <a href="mailto:mohitagarwal4215@gmail.com?subject=Inquiry%20regarding%20Sutram%20Architecture" class="proj-action-btn proj-btn-outline">CONTACT REGARDING CODE ↗</a>
-                            </div>
-                        </div>
-
-                        <div class="proj-preview-pane">
-                            <div class="preview-console-header">
-                                <div class="console-dots">
-                                    <span class="mock-dot dot-r"></span>
-                                    <span class="mock-dot dot-y"></span>
-                                    <span class="mock-dot dot-g"></span>
-                                </div>
-                                <span class="console-host">sih.gov.in // PROBLEM-STATEMENT-168</span>
-                                <span class="console-status status-gold">● RANK 1</span>
-                            </div>
-                            <div class="preview-console-body">
-                                <div class="telemetry-grid">
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">CHALLENGE</span>
-                                        <span class="telemetry-val">SIH National PS 168</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">CORE LOGIC</span>
-                                        <span class="telemetry-val">Deterministic State Engine</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">COMPLEXITY</span>
-                                        <span class="telemetry-val val-highlight">O(N log N) Bound</span>
-                                    </div>
-                                    <div class="telemetry-item">
-                                        <span class="telemetry-label">STAGE</span>
-                                        <span class="telemetry-val">Internal Rounds Qualified</span>
-                                    </div>
-                                </div>
-                                <div class="console-code-snippet">
-                                    <span class="code-line"><span class="code-kw">class</span> <span class="code-fn">SutramStateSolver</span>:</span>
-                                    <span class="code-line code-indent"><span class="code-kw">def</span> <span class="code-fn">optimize_dispatch</span>(self, state_graph):</span>
-                                    <span class="code-line code-indent"><span class="code-kw">return</span> heapq.heappop(self.priority_queue)</span>
-                                </div>
-                            </div>
-                            <div class="preview-console-footer">
-                                <span class="console-stamp">[ SMART INDIA HACKATHON ARCHITECTURE ]</span>
-                                <span class="console-ver">ALGO v1.6.8</span>
                             </div>
                         </div>
                     </article>
 
-                    <!-- ROW 4: Staggered 2-Column Grid (Startup Conclave + Enterprise Vision) -->
-                    <div class="proj-row">
-                        <!-- PROJECT 5: Startup Conclave Website -->
-                        <article class="proj-slide proj-slide--half" data-project="startup-conclave" data-category="fullstack">
-                            <div class="proj-preview-pane">
-                                <div class="preview-console-header">
-                                    <div class="console-dots">
-                                        <span class="mock-dot dot-r"></span>
-                                        <span class="mock-dot dot-y"></span>
-                                        <span class="mock-dot dot-g"></span>
-                                    </div>
-                                    <span class="console-host">startupconclave.in · Live</span>
-                                    <span class="console-status status-online">● CONCURRENCY</span>
+                    <!-- PROJECT 4: Sutram -->
+                    <article class="proj-card" data-project="sutram" data-category="hackathon">
+                        <div class="proj-visual-box visual-dark">
+                            <span class="proj-num-pill">04 / 06</span>
+                            <span class="proj-status-chip">SIH QUALIFIER · PS 168</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono text-pink">O(N log N) ENGINE</span>
+                                <h4 class="pv-big text-cream">SUTRAM<br>SOLVER</h4>
+                            </div>
+                        </div>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">NATIONAL HACKATHON • SMART INDIA HACKATHON</span>
+                            <h3 class="proj-card-title">Sutram — Algorithmic Solver</h3>
+                            <p class="proj-card-desc">Qualified the Smart India Hackathon internal rounds with modular state-machine algorithms solving national Problem Statement 168.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
+                                    <span>Algorithms</span>
+                                    <span>Python</span>
+                                    <span>SIH PS 168</span>
                                 </div>
-                                <div class="preview-console-body preview-compact">
-                                    <div class="telemetry-badge-card">
-                                        <div class="t-badge-head">
-                                            <span class="t-badge-tag">OFFICIAL EVENT INFRASTRUCTURE</span>
-                                            <span class="t-badge-metric">2,500+</span>
-                                        </div>
-                                        <div class="t-badge-stats">
-                                            <span>STACK: REACT + NEXT.JS + CLOUDFLARE</span>
-                                            <span>FEATURES: VENTURE PITCHES &amp; TICKETING</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="preview-console-footer">
-                                    <span class="console-stamp">[ OFFICIAL AKGEC SUMMIT INFRASTRUCTURE ]</span>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="sutram" aria-label="View Sutram Case Study">↗</button>
                                 </div>
                             </div>
+                        </div>
+                    </article>
 
-                            <div class="proj-info">
-                                <div class="proj-info-header">
-                                    <span class="proj-category">05 / EVENT INFRASTRUCTURE</span>
-                                    <h3 class="proj-name">Startup Conclave Event Platform</h3>
-                                </div>
-                                <p class="proj-desc">
-                                    Architected and launched the official interactive web presence for the AKGEC Startup Conclave, facilitating venture discovery, keynote schedules, and high-concurrency visitor registrations.
-                                </p>
-                                <div class="proj-tags">
+                    <!-- PROJECT 5: Startup Conclave -->
+                    <article class="proj-card" data-project="startup-conclave" data-category="fullstack">
+                        <div class="proj-visual-box visual-cream-alt">
+                            <span class="proj-num-pill">05 / 06</span>
+                            <span class="proj-status-chip">2,500+ ATTENDEES</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono">AKGEC OFFICIAL</span>
+                                <h4 class="pv-big">STARTUP<br>CONCLAVE</h4>
+                            </div>
+                        </div>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">EVENT INFRASTRUCTURE • HIGH CONCURRENCY</span>
+                            <h3 class="proj-card-title">Startup Conclave Platform</h3>
+                            <p class="proj-card-desc">Official interactive summit website facilitating venture discovery, keynote schedules, and high-concurrency visitor registrations.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
                                     <span>React</span>
                                     <span>Next.js</span>
-                                    <span>Tailwind CSS</span>
-                                    <span>High Concurrency</span>
+                                    <span>Tailwind</span>
                                 </div>
-                                <div class="proj-links">
-                                    <button type="button" class="proj-action-btn project-case-btn" data-project="startup-conclave">CASE STUDY ↗</button>
-                                    <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer" class="proj-action-btn proj-btn-outline">GITHUB ↗</a>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="startup-conclave" aria-label="View Startup Conclave Case Study">↗</button>
                                 </div>
                             </div>
-                        </article>
+                        </div>
+                    </article>
 
-                        <!-- PROJECT 6: CampusConnect / Enterprise Vision -->
-                        <article class="proj-slide proj-slide--half" data-project="campus-vision" data-category="ai">
-                            <div class="proj-preview-pane">
-                                <div class="preview-console-header">
-                                    <div class="console-dots">
-                                        <span class="mock-dot dot-r"></span>
-                                        <span class="mock-dot dot-y"></span>
-                                        <span class="mock-dot dot-g"></span>
-                                    </div>
-                                    <span class="console-host">MLOPS-PIPELINE // QDRANT-512</span>
-                                    <span class="console-status status-online">● RUNNING</span>
-                                </div>
-                                <div class="preview-console-body preview-compact">
-                                    <div class="telemetry-badge-card">
-                                        <div class="t-badge-head">
-                                            <span class="t-badge-tag">VECTOR RETRIEVAL &amp; INFERENCE</span>
-                                            <span class="t-badge-metric">&lt; 38ms</span>
-                                        </div>
-                                        <div class="t-badge-stats">
-                                            <span>INDEXED: 15,420+ ASSETS (FASTEMBED)</span>
-                                            <span>ENGINE: PYTORCH + QDRANT + DOCKER</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="preview-console-footer">
-                                    <span class="console-stamp">[ PRODUCTION MLOPS &amp; VECTOR PIPELINE ]</span>
-                                </div>
+                    <!-- PROJECT 6: Enterprise Vision & RAG -->
+                    <article class="proj-card" data-project="campus-vision" data-category="ai">
+                        <div class="proj-visual-box visual-pink">
+                            <span class="proj-num-pill">06 / 06</span>
+                            <span class="proj-status-chip">15,420+ ASSETS · &lt;38MS</span>
+                            <div class="proj-visual-center">
+                                <span class="pv-mono">QDRANT + FASTEMBED</span>
+                                <h4 class="pv-big">VISION<br>&amp; RAG</h4>
                             </div>
-
-                            <div class="proj-info">
-                                <div class="proj-info-header">
-                                    <span class="proj-category">06 / MLOPS & VECTOR RETRIEVAL</span>
-                                    <h3 class="proj-name">Enterprise Vision & RAG System</h3>
-                                </div>
-                                <p class="proj-desc">
-                                    Production multimodal inference and vector retrieval architecture processing over 15k+ high-resolution assets with FastEmbed embeddings, sub-50ms Qdrant lookups, and Dockerized microservice workers.
-                                </p>
-                                <div class="proj-tags">
-                                    <span>Python</span>
+                        </div>
+                        <div class="proj-card-body">
+                            <span class="proj-meta-label">MLOPS &amp; VECTOR RETRIEVAL • DOCKERIZED</span>
+                            <h3 class="proj-card-title">Enterprise Vision &amp; RAG System</h3>
+                            <p class="proj-card-desc">Production multimodal inference and vector retrieval architecture processing 15k+ assets with FastEmbed and sub-50ms Qdrant lookups.</p>
+                            <div class="proj-card-footer">
+                                <div class="proj-mini-tags">
                                     <span>PyTorch</span>
                                     <span>Qdrant</span>
                                     <span>Docker</span>
-                                    <span>FastEmbed</span>
                                 </div>
-                                <div class="proj-links">
-                                    <button type="button" class="proj-action-btn project-case-btn" data-project="campus-vision">CASE STUDY ↗</button>
-                                    <a href="mailto:mohitagarwal4215@gmail.com?subject=Inquiry%20regarding%20Vision%20Pipeline" class="proj-action-btn proj-btn-outline">CONTACT REGARDING CODE ↗</a>
+                                <div class="proj-card-actions">
+                                    <button type="button" class="circle-arrow-btn project-case-btn" data-project="campus-vision" aria-label="View Enterprise Vision Case Study">↗</button>
                                 </div>
                             </div>
-                        </article>
-                    </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-cta-center">
+                    <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer" class="nb-btn nb-btn-pink">
+                        <span>EXPLORE GITHUB REPOSITORIES</span>
+                        <span aria-hidden="true">↗</span>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SECTION 4: EXPERIENCE & LEADERSHIP ==================== -->
-        <section class="experience-section" id="experience">
-            <div class="experience-container">
-                <div class="projects-header-row">
+        <!-- ==================== SECTION 04: EXPERIENCE & LEADERSHIP (DARK ESPRESSO) ==================== -->
+        <section class="dark-exp-section" id="experience">
+            <div class="section-inner">
+                <div class="section-header-flex">
                     <div>
-                        <div class="section-eyebrow">
-                            <span class="eyebrow-num">04</span>
-                            <span class="eyebrow-title">EXPERIENCE &amp; LEADERSHIP TIMELINE</span>
-                        </div>
-                        <h2 class="section-display-title">Roles, <span class="serif-italic">community</span> &amp; discipline.</h2>
+                        <div class="section-tag tag-on-dark">04 / EXPERIENCE &amp; LEADERSHIP</div>
+                        <h2 class="section-headline headline-on-dark">
+                            ROLES, LEADERSHIP &amp;<br>
+                            REAL-WORLD <span class="hl-pink">IMPACT.</span>
+                        </h2>
                     </div>
 
-                    <div class="filter-bar" id="exp-filter-bar" role="group" aria-label="Filter experience by category">
-                        <button type="button" class="filter-pill is-active" data-exp-filter="all">All (8)</button>
-                        <button type="button" class="filter-pill" data-exp-filter="tech">Tech &amp; Lead</button>
-                        <button type="button" class="filter-pill" data-exp-filter="impact">Social Impact</button>
-                        <button type="button" class="filter-pill" data-exp-filter="creative">Creative &amp; Athletics</button>
+                    <div class="filter-bar filter-bar-dark" id="exp-filter-bar" role="group" aria-label="Filter experience">
+                        <button type="button" class="filter-pill is-active" data-exp-filter="all">ALL (8)</button>
+                        <button type="button" class="filter-pill" data-exp-filter="tech">TECH &amp; LEAD</button>
+                        <button type="button" class="filter-pill" data-exp-filter="impact">SOCIAL IMPACT</button>
+                        <button type="button" class="filter-pill" data-exp-filter="creative">CREATIVE</button>
                     </div>
                 </div>
 
-                <div class="editorial-timeline">
-                    <!-- 1: Omnikon ORG -->
-                    <div class="exp-row" data-exp-cat="tech">
-                        <div class="exp-meta">
-                            <span class="exp-date">2025 — PRESENT</span>
-                            <span class="exp-badge">OPEN SOURCE</span>
+                <div class="exp-cards-grid">
+                    <article class="exp-dark-card" data-exp-cat="tech">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2025 — PRESENT</span>
+                            <span class="exp-cat-tag">OPEN SOURCE</span>
                         </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Core Team Member</h3>
-                            <h4 class="exp-org">Omnikon ORG · Open Source Developer Collective</h4>
-                            <p class="exp-desc">
-                                Contributing to student-led open-source tools, collaborative developer platforms, and engineering mentorship initiatives across the technical community.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Collaborative Dev</span>
-                                <span>Open Source</span>
-                                <span>Tooling</span>
-                            </div>
+                        <h3 class="exp-card-role">Core Team Member</h3>
+                        <p class="exp-card-org">Omnikon ORG · Developer Collective</p>
+                        <p class="exp-card-desc">Contributing to student-led open-source tools, collaborative developer platforms, and engineering mentorship initiatives.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="tech">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2025 — PRESENT</span>
+                            <span class="exp-cat-tag">CAMPUS LEAD</span>
+                        </div>
+                        <h3 class="exp-card-role">HR &amp; Administrative Lead</h3>
+                        <p class="exp-card-org">Software on Service (SoS) · AKGEC</p>
+                        <p class="exp-card-desc">Directing HR workflows, team coordination, and execution for AKGEC’s premier student software consultancy body.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="tech">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2025</span>
+                            <span class="exp-cat-tag">INSTITUTIONAL</span>
+                        </div>
+                        <h3 class="exp-card-role">Internal SIH Coordinator</h3>
+                        <p class="exp-card-org">Smart India Hackathon · AKGEC</p>
+                        <p class="exp-card-desc">Coordinated campus-wide SIH selection rounds, mentoring 30+ teams on technical feasibility and jury presentations.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="impact">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2024 — PRESENT</span>
+                            <span class="exp-cat-tag">SOCIAL IMPACT</span>
+                        </div>
+                        <h3 class="exp-card-role">Volunteer &amp; Grassroots Educator</h3>
+                        <p class="exp-card-org">Slum Swaraj Foundation · NGO</p>
+                        <p class="exp-card-desc">Conducting grassroots teaching sessions, supply distribution drives, and mentorship for underprivileged children.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="impact">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2024 — PRESENT</span>
+                            <span class="exp-cat-tag">OUTREACH</span>
+                        </div>
+                        <h3 class="exp-card-role">Volunteer &amp; Social Media Manager</h3>
+                        <p class="exp-card-org">Robin Hood Army · Zero-Funds Welfare</p>
+                        <p class="exp-card-desc">Executing digital campaigns and volunteer mobilization drives to eliminate food waste and distribute meals across the city.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="creative">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2024 — PRESENT</span>
+                            <span class="exp-cat-tag">MEDIA</span>
+                        </div>
+                        <h3 class="exp-card-role">Digital Video Storyteller</h3>
+                        <p class="exp-card-org">@madhavhumohitkrluga · IG &amp; YT</p>
+                        <p class="exp-card-desc">Producing daily digital video storytelling, demonstrating creative consistency and audience retention.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="impact">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2023 — 2024</span>
+                            <span class="exp-cat-tag">PEDAGOGY</span>
+                        </div>
+                        <h3 class="exp-card-role">Private Academic Tutor</h3>
+                        <p class="exp-card-org">Mathematics &amp; Science (Up to Class 12)</p>
+                        <p class="exp-card-desc">Mentored secondary students in math and science, translating complex concepts into intuitive problem-solving heuristics.</p>
+                    </article>
+
+                    <article class="exp-dark-card" data-exp-cat="creative">
+                        <div class="exp-card-head">
+                            <span class="exp-date-pill">2023 — 2024</span>
+                            <span class="exp-cat-tag">ATHLETICS</span>
+                        </div>
+                        <h3 class="exp-card-role">Gym &amp; Fitness Coach</h3>
+                        <p class="exp-card-org">Tarvin Health &amp; Fitness Zone</p>
+                        <p class="exp-card-desc">Instructed clients on biomechanics and conditioning, drawing from competitive powerlifting discipline.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 05: TOOLKIT & MILESTONES (HOT PINK ARCHES) ==================== -->
+        <section class="toolkit-section" id="achievements">
+            <div class="section-inner">
+                <div class="section-tag tag-on-pink">05 / TOOLKIT &amp; MILESTONES</div>
+                <h2 class="section-headline headline-on-pink">
+                    TOOLS CHANGE.<br>
+                    CURIOSITY STAYS.
+                </h2>
+
+                <!-- 4 Arched/Tombstone Cards -->
+                <div class="arches-grid">
+                    <div class="arch-card tilt-left">
+                        <div class="arch-icon">⚙</div>
+                        <h3 class="arch-title">MLOPS &amp; AI</h3>
+                        <p class="arch-items">PyTorch • FastEmbed • Qdrant • LangChain • Gemini API</p>
+                    </div>
+                    <div class="arch-card">
+                        <div class="arch-icon">⌘</div>
+                        <h3 class="arch-title">FULL-STACK</h3>
+                        <p class="arch-items">Next.js 14 • React • TypeScript • Payload CMS • FastAPI</p>
+                    </div>
+                    <div class="arch-card">
+                        <div class="arch-icon">◈</div>
+                        <h3 class="arch-title">INFRA &amp; DATA</h3>
+                        <p class="arch-items">Docker • Kubernetes • PostgreSQL • OpenCV • WebSockets</p>
+                    </div>
+                    <div class="arch-card tilt-right">
+                        <div class="arch-icon">✦</div>
+                        <h3 class="arch-title">CRAFT &amp; LEAD</h3>
+                        <p class="arch-items">System Design • Pitching • Video Production • Solo Flute</p>
+                    </div>
+                </div>
+
+                <!-- Milestones Carousel inside Toolkit -->
+                <div class="milestones-block">
+                    <div class="achieve-controls">
+                        <span class="milestones-label">VERIFIED MILESTONES (8)</span>
+                        <div class="achieve-nav-group">
+                            <button type="button" class="achieve-nav-btn" id="achieve-prev-btn" aria-label="Previous Achievement">←</button>
+                            <div class="achieve-track-wrap"><div class="achieve-track-fill" id="achieve-progress-fill"></div></div>
+                            <span class="achieve-counter" id="achieve-counter">1 / 8</span>
+                            <button type="button" class="achieve-nav-btn" id="achieve-next-btn" aria-label="Next Achievement">→</button>
                         </div>
                     </div>
 
-                    <!-- 2: Software on Service (SoS) -->
-                    <div class="exp-row" data-exp-cat="tech">
-                        <div class="exp-meta">
-                            <span class="exp-date">2025 — PRESENT</span>
-                            <span class="exp-badge">CAMPUS LEADERSHIP</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">HR & Administrative Lead</h3>
-                            <h4 class="exp-org">Software on Service (SoS) · AKGEC</h4>
-                            <p class="exp-desc">
-                                Directing human resources, team workflows, event execution, and institutional coordination for AKGEC’s premier software engineering and student consultancy body.
-                            </p>
-                            <div class="exp-tags">
-                                <span>HR Leadership</span>
-                                <span>Workflow Mgmt</span>
-                                <span>Operations</span>
+                    <div class="achieve-slider-viewport" id="achieve-viewport">
+                        <div class="achieve-slider-track" id="achieve-track">
+                            <div class="achieve-card" data-idx="0">
+                                <span class="achieve-top-tag">1ST POSITION · TEAM ROCKET</span>
+                                <h3 class="achieve-title">TechXtract Hackathon Winner</h3>
+                                <p class="achieve-desc">Co-founded and pitched 'The Upcycle Engine', capturing 1st position in the National Social Media Challenge.</p>
+                                <span class="achieve-pill">1ST PRIZE WINNER</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 3: SIH Coordinator -->
-                    <div class="exp-row" data-exp-cat="tech">
-                        <div class="exp-meta">
-                            <span class="exp-date">2025</span>
-                            <span class="exp-badge">INSTITUTIONAL</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Internal SIH Coordinator</h3>
-                            <h4 class="exp-org">Smart India Hackathon · AKGEC Chapter</h4>
-                            <p class="exp-desc">
-                                Coordinated campus-wide internal selection rounds for SIH 2025. Guided 30+ teams on technical feasibility, jury evaluations, and algorithmic project presentations.
-                            </p>
-                            <div class="exp-tags">
-                                <span>SIH Operations</span>
-                                <span>Team Mentorship</span>
-                                <span>Feasibility Review</span>
+                            <div class="achieve-card" data-idx="1">
+                                <span class="achieve-top-tag">2ND POSITION · TEAM FAMILIES</span>
+                                <h3 class="achieve-title">GDG AKGEC Code Theft Auto</h3>
+                                <p class="achieve-desc">Secured 2nd position in the competitive team algorithm and capture-the-flag stages at GDG AKGEC.</p>
+                                <span class="achieve-pill">RUNNER-UP</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 4: Slum Swaraj Foundation -->
-                    <div class="exp-row" data-exp-cat="impact">
-                        <div class="exp-meta">
-                            <span class="exp-date">2024 — PRESENT</span>
-                            <span class="exp-badge">SOCIAL IMPACT</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Volunteer & Grassroots Educator</h3>
-                            <h4 class="exp-org">Slum Swaraj Foundation · AKGEC Student NGO</h4>
-                            <p class="exp-desc">
-                                Conducting grassroots teaching sessions, educational supply distribution drives, and holistic mentorship for underprivileged children in local communities.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Grassroots Teaching</span>
-                                <span>Community Welfare</span>
-                                <span>Mentorship</span>
+                            <div class="achieve-card" data-idx="2">
+                                <span class="achieve-top-tag">IIT DELHI NATIONAL</span>
+                                <h3 class="achieve-title">WasteChakra 2026 Qualifier</h3>
+                                <p class="achieve-desc">Pitched an AI-driven waste capacity routing model, qualifying for Round 1 &amp; Round 2 at IIT Delhi.</p>
+                                <span class="achieve-pill">ROUND 2 QUALIFIER</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 5: Robin Hood Army -->
-                    <div class="exp-row" data-exp-cat="impact">
-                        <div class="exp-meta">
-                            <span class="exp-date">2024 — PRESENT</span>
-                            <span class="exp-badge">DIGITAL OUTREACH</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Volunteer & Social Media Manager</h3>
-                            <h4 class="exp-org">Robin Hood Army · Zero-Funds Welfare</h4>
-                            <p class="exp-desc">
-                                Executing social media campaigns and volunteer mobilization drives to eliminate food waste and distribute meals to marginalized families across the city.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Civic Mobilization</span>
-                                <span>Digital Strategy</span>
-                                <span>Social Welfare</span>
+                            <div class="achieve-card" data-idx="3">
+                                <span class="achieve-top-tag">VENTURE STRATEGY</span>
+                                <h3 class="achieve-title">National Pitch Finalist</h3>
+                                <p class="achieve-desc">Presented pitch decks and financial models at Startup Pitch Arena, Hacksagon, and Fortune 26 at DTU.</p>
+                                <span class="achieve-pill">DTU FINALIST</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 6: Content Creator -->
-                    <div class="exp-row" data-exp-cat="creative">
-                        <div class="exp-meta">
-                            <span class="exp-date">2024 — PRESENT</span>
-                            <span class="exp-badge">CREATIVE MEDIA</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Digital Video Storyteller</h3>
-                            <h4 class="exp-org">Instagram & YouTube · @madhavhumohitkrluga</h4>
-                            <p class="exp-desc">
-                                Producing daily digital video content, demonstrating consistency in visual storytelling, audience retention, and disciplined creative workflow management.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Visual Storytelling</span>
-                                <span>Video Production</span>
-                                <span>Audience Engagement</span>
+                            <div class="achieve-card" data-idx="4">
+                                <span class="achieve-top-tag">TOP 10 NATIONWIDE</span>
+                                <h3 class="achieve-title">NIT Kurukshetra Trading</h3>
+                                <p class="achieve-desc">Ranked in the final top-10 nationwide in NIT Kurukshetra’s algorithmic virtual trading challenge.</p>
+                                <span class="achieve-pill">TOP 10 LEADERBOARD</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 7: Academic Tutor -->
-                    <div class="exp-row" data-exp-cat="impact">
-                        <div class="exp-meta">
-                            <span class="exp-date">2023 — 2024</span>
-                            <span class="exp-badge">PEDAGOGY</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Private Academic Tutor</h3>
-                            <h4 class="exp-org">Curriculum Clarification & Instruction (Up to Class 12)</h4>
-                            <p class="exp-desc">
-                                Mentored secondary students in mathematics and science, translating complex syllabus concepts into intuitive problem-solving heuristics.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Pedagogy</span>
-                                <span>Mathematics</span>
-                                <span>Curriculum Clarity</span>
+                            <div class="achieve-card" data-idx="5">
+                                <span class="achieve-top-tag">ACADEMIC STANDING</span>
+                                <h3 class="achieve-title">8.48 CGPA &amp; 95% ICSE</h3>
+                                <p class="achieve-desc">Consistently among top performers across B.Tech Information Technology coursework at AKGEC.</p>
+                                <span class="achieve-pill">TOP TIER STUDENT</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- 8: Fitness Trainer -->
-                    <div class="exp-row" data-exp-cat="creative">
-                        <div class="exp-meta">
-                            <span class="exp-date">2023 — 2024</span>
-                            <span class="exp-badge">ATHLETICS</span>
-                        </div>
-                        <div class="exp-content">
-                            <h3 class="exp-role">Gym & Fitness Coach</h3>
-                            <h4 class="exp-org">Tarvin Health & Fitness Zone</h4>
-                            <p class="exp-desc">
-                                Instructed clients on biomechanics, hypertrophy, and physical conditioning, drawing from competitive powerlifting discipline and athletic training standards.
-                            </p>
-                            <div class="exp-tags">
-                                <span>Biomechanics</span>
-                                <span>Powerlifting</span>
-                                <span>Discipline</span>
+                            <div class="achieve-card" data-idx="6">
+                                <span class="achieve-top-tag">OPEN ATHLETICS</span>
+                                <h3 class="achieve-title">Powerlifting Bronze Medalist</h3>
+                                <p class="achieve-desc">Earned a Bronze Medal in Open Category competitive powerlifting, embodying athletic discipline.</p>
+                                <span class="achieve-pill">BRONZE MEDAL</span>
+                            </div>
+                            <div class="achieve-card" data-idx="7">
+                                <span class="achieve-top-tag">SOLO ARTIST</span>
+                                <h3 class="achieve-title">IIT Delhi Rendezvous Solo Flute</h3>
+                                <p class="achieve-desc">Delivered an offline solo flute performance at the 51st Edition of Rendezvous at IIT Delhi.</p>
+                                <span class="achieve-pill">SOLO ARTIST</span>
                             </div>
                         </div>
                     </div>
@@ -960,112 +723,34 @@
             </div>
         </section>
 
-        <!-- ==================== SECTION 5: ACHIEVEMENTS & MILESTONES ==================== -->
-        <section class="achievements-section" id="achievements">
-            <div class="achievements-container">
-                <div class="section-eyebrow">
-                    <span class="eyebrow-num">05</span>
-                    <span class="eyebrow-title">ACHIEVEMENTS & BADGES</span>
-                </div>
-
-                <!-- Carousel Controls -->
-                <div class="achieve-controls">
-                    <button type="button" class="achieve-nav-btn" id="achieve-prev-btn" aria-label="Previous Achievement">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 19l-7-7 7-7"/></svg>
-                    </button>
-                    <div class="achieve-track-wrap">
-                        <div class="achieve-track-fill" id="achieve-progress-fill"></div>
-                    </div>
-                    <span class="achieve-counter" id="achieve-counter">1 / 8</span>
-                    <button type="button" class="achieve-nav-btn" id="achieve-next-btn" aria-label="Next Achievement">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg>
-                    </button>
-                </div>
-
-                <div class="achieve-slider-viewport" id="achieve-viewport">
-                    <div class="achieve-slider-track" id="achieve-track">
-                        <!-- Card 1 -->
-                        <div class="achieve-card" data-idx="0">
-                            <span class="achieve-top-tag">1ST POSITION · TEAM ROCKET</span>
-                            <h3 class="achieve-title">TechXtract Hackathon Winner</h3>
-                            <p class="achieve-desc">Co-founded and pitched 'The Upcycle Engine', capturing 1st position in the National Social Media Challenge.</p>
-                            <span class="achieve-pill">HACKATHON WINNER</span>
-                        </div>
-                        <!-- Card 2 -->
-                        <div class="achieve-card" data-idx="1">
-                            <span class="achieve-top-tag">2ND POSITION · TEAM FAMILIES</span>
-                            <h3 class="achieve-title">GDG AKGEC Code Theft Auto</h3>
-                            <p class="achieve-desc">Secured 2nd position in the competitive team algorithm and capture-the-flag stages at GDG AKGEC.</p>
-                            <span class="achieve-pill">RUNNER-UP</span>
-                        </div>
-                        <!-- Card 3 -->
-                        <div class="achieve-card" data-idx="2">
-                            <span class="achieve-top-tag">IIT DELHI NATIONAL</span>
-                            <h3 class="achieve-title">WasteChakra 2026 Qualifier</h3>
-                            <p class="achieve-desc">Pitched an AI-driven waste capacity routing model, successfully qualifying for Round 1 & Round 2 at IIT Delhi.</p>
-                            <span class="achieve-pill">ROUND 2 QUALIFIER</span>
-                        </div>
-                        <!-- Card 4 -->
-                        <div class="achieve-card" data-idx="3">
-                            <span class="achieve-top-tag">VENTURE STRATEGY</span>
-                            <h3 class="achieve-title">National Pitch Finalist</h3>
-                            <p class="achieve-desc">Presented comprehensive pitch decks and financial modeling at Startup Pitch Arena, Hacksagon, and Fortune 26 at DTU.</p>
-                            <span class="achieve-pill">DTU FINALIST</span>
-                        </div>
-                        <!-- Card 5 -->
-                        <div class="achieve-card" data-idx="4">
-                            <span class="achieve-top-tag">TOP 10 NATIONWIDE</span>
-                            <h3 class="achieve-title">NIT Kurukshetra Trading</h3>
-                            <p class="achieve-desc">Ranked in the final top-10 nationwide in NIT Kurukshetra’s algorithmic virtual cryptocurrency trading challenge.</p>
-                            <span class="achieve-pill">TOP 10 LEADERBOARD</span>
-                        </div>
-                        <!-- Card 6 -->
-                        <div class="achieve-card" data-idx="5">
-                            <span class="achieve-top-tag">ACADEMIC STANDING</span>
-                            <h3 class="achieve-title">8.48 CGPA & 95% ICSE</h3>
-                            <p class="achieve-desc">Consistently among the top performers across B.Tech Information Technology coursework at AKGEC.</p>
-                            <span class="achieve-pill">TOP TIER STUDENT</span>
-                        </div>
-                        <!-- Card 7 -->
-                        <div class="achieve-card" data-idx="6">
-                            <span class="achieve-top-tag">OPEN ATHLETICS</span>
-                            <h3 class="achieve-title">Powerlifting Bronze Medalist</h3>
-                            <p class="achieve-desc">Earned a Bronze Medal in Open Category competitive powerlifting, embodying discipline and athletic resilience.</p>
-                            <span class="achieve-pill">BRONZE MEDAL</span>
-                        </div>
-                        <!-- Card 8 -->
-                        <div class="achieve-card" data-idx="7">
-                            <span class="achieve-top-tag">SOLO ARTIST</span>
-                            <h3 class="achieve-title">IIT Delhi Rendezvous Solo Flute</h3>
-                            <p class="achieve-desc">Delivered an offline solo flute performance at the 51st Edition of Rendezvous at IIT Delhi.</p>
-                            <span class="achieve-pill">SOLO ARTIST</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SECTION 6: ARCHIVAL GALLERY & CERTIFICATES ==================== -->
+        <!-- ==================== SECTION 06: GALLERY & ALL 18 CERTIFICATES (CREAM) ==================== -->
         <section class="gallery-section" id="gallery">
-            <div class="gallery-container">
-                <div class="projects-header-row">
+            <div class="section-inner">
+                <div class="section-header-flex">
                     <div>
-                        <div class="section-eyebrow">
-                            <span class="eyebrow-num">06</span>
-                            <span class="eyebrow-title">ARCHIVAL EVIDENCE &amp; VERIFICATIONS</span>
-                        </div>
-                        <h2 class="section-display-title">Certificates &amp; <span class="serif-italic">campus</span> highlights.</h2>
+                        <div class="section-tag">06 / PROOF IN THE FIELD</div>
+                        <h2 class="section-headline">
+                            CERTIFICATES &amp;<br>
+                            CAMPUS <span class="hl-pink">MOMENTS.</span>
+                        </h2>
                     </div>
 
-                    <div class="filter-bar" id="gallery-filter-bar" role="group" aria-label="Filter gallery by category">
-                        <button type="button" class="filter-pill is-active" data-gallery-filter="all">All (25)</button>
-                        <button type="button" class="filter-pill" data-gallery-filter="certificate">Certificates (18)</button>
-                        <button type="button" class="filter-pill" data-gallery-filter="event">Campus &amp; Events (7)</button>
+                    <div class="filter-bar" id="gallery-filter-bar" role="group" aria-label="Filter gallery">
+                        <button type="button" class="filter-pill is-active" data-gallery-filter="all">ALL (26)</button>
+                        <button type="button" class="filter-pill" data-gallery-filter="certificate">CERTIFICATES (18)</button>
+                        <button type="button" class="filter-pill" data-gallery-filter="event">CAMPUS &amp; EVENTS (8)</button>
                     </div>
                 </div>
 
                 <div class="gallery-grid" id="gallery-grid">
-                    <!-- CAMPUS & EVENTS (7) -->
+                    <!-- CAMPUS & EVENTS (8) -->
+                    <div class="gallery-card" data-gallery-cat="event" data-img="assets/gallery/ngise-podium-2026.jpg" data-caption="2nd International Conference on Next Generation Information Systems Engineering (NGISE 2026) · AKGEC" tabindex="0">
+                        <img src="assets/gallery/ngise-podium-2026.jpg" alt="Mohit Agarwal at NGISE 2026 Podium" loading="lazy">
+                        <div class="gallery-scrim">
+                            <span class="gallery-pill">NGISE 2026</span>
+                            <span class="gallery-title">International Conference Podium</span>
+                        </div>
+                    </div>
                     <div class="gallery-card" data-gallery-cat="event" data-img="assets/gallery/dtu-presentation-1-full.webp" data-caption="Live Pitch Presentation — DTU Fortune '26 · Delhi Technological University" tabindex="0">
                         <img src="assets/gallery/dtu-presentation-1-thumb.webp" alt="Live Pitch Presentation — DTU Fortune '26" loading="lazy">
                         <div class="gallery-scrim">
@@ -1247,61 +932,55 @@
             </div>
         </section>
 
-        <!-- ==================== SECTION 7: STUDIO CONTACT & INQUIRIES ==================== -->
+        <!-- ==================== MARQUEE TICKER 3 (HOT PINK) ==================== -->
+        <div class="marquee-band marquee-pink" aria-hidden="true">
+            <div class="marquee-track">
+                <span>LET'S MAKE SOMETHING GOOD + SAY HELLO + OPEN TO 2026 ROLES +&nbsp;</span>
+                <span>LET'S MAKE SOMETHING GOOD + SAY HELLO + OPEN TO 2026 ROLES +&nbsp;</span>
+                <span>LET'S MAKE SOMETHING GOOD + SAY HELLO + OPEN TO 2026 ROLES +&nbsp;</span>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION 07: CONTACT (HOT PINK + PODIUM PHOTO) ==================== -->
         <section class="contact-section" id="contact">
-            <div class="contact-container">
-                <div class="contact-split-row">
-                    <!-- Left: Availability & Direct Headline -->
-                    <div class="contact-headline-col">
-                        <div class="section-eyebrow">
-                            <span class="eyebrow-num">07</span>
-                            <span class="eyebrow-title">COLLABORATION &amp; ROLES</span>
-                        </div>
-                        <h2 class="contact-massive-heading">
-                            Let’s engineer <span class="serif-italic text-gold">reliable systems</span> together.
+            <div class="section-inner">
+                <div class="contact-grid">
+                    <!-- Left: Headline + Podium Portrait -->
+                    <div class="contact-left-col">
+                        <div class="section-tag tag-on-pink">07 / SAY HELLO</div>
+                        <h2 class="section-headline headline-on-pink">
+                            LET’S WORK<br>
+                            TOGETHER.
                         </h2>
-                        <p class="contact-editorial-sub">
-                            Open to MLOps engineering, full-stack product teams, RAG retrieval pipelines, and impactful software roles for 2026.
+                        <p class="contact-sub-text">
+                            Open to MLOps engineering, full-stack systems, RAG architectures, and high-impact 2026 software roles.
                         </p>
 
-                        <!-- Direct Email Copy Banner -->
+                        <div class="contact-podium-frame">
+                            <img src="assets/gallery/ngise-podium-2026.jpg" alt="Mohit Agarwal speaking at NGISE 2026 International Conference" class="contact-podium-img" loading="lazy">
+                            <span class="podium-caption-pill">NGISE 2026 · AKGEC PODIUM</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Email Copy + Form -->
+                    <div class="contact-right-col">
                         <div class="contact-email-card">
-                            <div class="email-card-meta">
-                                <span class="card-label">DIRECT INBOX</span>
+                            <div>
+                                <span class="email-card-label">DIRECT INBOX</span>
                                 <a href="mailto:mohitagarwal4215@gmail.com" class="contact-email-link">mohitagarwal4215@gmail.com</a>
                             </div>
-                            <button type="button" class="contact-copy-pill" id="contact-copy-email-btn" title="Copy Email to Clipboard">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                            <button type="button" class="nb-btn nb-btn-dark" id="contact-copy-email-btn">
                                 <span id="contact-copy-email-text">COPY</span>
                             </button>
                         </div>
 
-                        <!-- Social Icons Row -->
-                        <div class="contact-socials-row">
-                            <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
-                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                            </a>
-                            <a href="https://www.linkedin.com/in/mohit-agarwal-48b59a259/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
-                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                            </a>
-                            <a href="https://instagram.com/madhavhumohitkrluga" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram Profile">
-                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-width="1.8"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke-width="1.8"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-width="2"/></svg>
-                            </a>
-                            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="social-icon-btn" download="Mohit_Agarwal_Resume.pdf" title="Download Resume">
-                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Right: Direct Form Transmission -->
-                    <div class="contact-actions-col">
-                        <form id="contact-form" class="dossier-form" action="https://formsubmit.co/mohitagarwal4215@gmail.com" method="POST">
+                        <form id="contact-form" class="nb-form" action="https://formsubmit.co/mohitagarwal4215@gmail.com" method="POST">
                             <input type="hidden" name="_subject" value="New Portfolio Inquiry for Mohit Agarwal">
                             <input type="hidden" name="_captcha" value="true">
                             <input type="hidden" name="_template" value="table">
                             <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 
-                            <div class="form-inputs-grid">
+                            <div class="form-row-2">
                                 <div class="form-field">
                                     <label for="contact-name" class="field-label">YOUR NAME</label>
                                     <input type="text" id="contact-name" name="name" class="field-input" placeholder="e.g. Alex Mercer" required>
@@ -1313,88 +992,69 @@
                             </div>
                             <div class="form-field">
                                 <label for="contact-msg" class="field-label">PROJECT OR ROLE INQUIRY</label>
-                                <textarea id="contact-msg" name="message" rows="4" class="field-input field-textarea" placeholder="Tell me about your team, system goals, or inquiry..." required></textarea>
+                                <textarea id="contact-msg" name="message" rows="4" class="field-input field-textarea" placeholder="Tell me about your team or project..." required></textarea>
                             </div>
-                            <button type="submit" id="contact-submit-btn" class="form-submit-btn">
-                                <span id="contact-submit-text">SEND MESSAGE</span>
-                                <span class="submit-arrow">→</span>
+                            <button type="submit" id="contact-submit-btn" class="nb-btn nb-btn-dark form-submit-full">
+                                <span id="contact-submit-text">GET IN TOUCH</span>
+                                <span aria-hidden="true">↗</span>
                             </button>
                             <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
                         </form>
                     </div>
                 </div>
-
-                <!-- ==================== FOOTER ==================== -->
-                <footer class="site-footer">
-                    <div class="footer-bottom-line">
-                        <span>© 2026 MOHIT AGARWAL</span>
-                        <span class="footer-sep">·</span>
-                        <span>B.TECH IT · AKGEC GHAZIABAD</span>
-                        <span class="footer-sep">·</span>
-                        <span>MLOPS &amp; FULL-STACK SYSTEMS</span>
-                    </div>
-                </footer>
             </div>
         </section>
+
+        <!-- ==================== FOOTER (DARK ESPRESSO) ==================== -->
+        <footer class="site-footer">
+            <div class="section-inner footer-inner">
+                <div class="footer-brand">
+                    <span class="logo-dot" aria-hidden="true"></span>
+                    <span>MOHIT AGARWAL</span>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/mohit4215" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+                    <a href="https://www.linkedin.com/in/mohit-agarwal-48b59a259/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+                    <a href="https://instagram.com/madhavhumohitkrluga" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" download="Mohit_Agarwal_Resume.pdf">RESUME ↓</a>
+                    <a href="#top" class="footer-top-link">BACK TO TOP ↑</a>
+                </div>
+                <div class="footer-copy">© 2026 · B.TECH IT AKGEC GHAZIABAD</div>
+            </div>
+        </footer>
     </main>
 
     <!-- ==========================================
-         FLOATING AUDIO / MICRO-HAPTICS CONTROLLER
+         FLOATING SOUND TOGGLE
          ========================================== -->
     <div class="sound-controller-wrap" id="sound-controller-wrap">
-        <button type="button" id="sound-toggle" class="sound-toggle-btn" aria-label="Toggle interaction sound effects" aria-pressed="false" title="Toggle audio feedback (Pure Web Audio)">
-            <span class="sound-icon-indicator" aria-hidden="true">
-                <svg class="sound-icon-mute" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
-                <svg class="sound-icon-active" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
-            </span>
+        <button type="button" id="sound-toggle" class="sound-toggle-btn" aria-label="Toggle interaction sound effects" aria-pressed="false" title="Toggle audio feedback">
             <span class="sound-label" id="sound-label">SOUND OFF</span>
-            <span class="sound-eq-bars" aria-hidden="true">
-                <span class="eq-bar bar-1"></span>
-                <span class="eq-bar bar-2"></span>
-                <span class="eq-bar bar-3"></span>
-            </span>
         </button>
     </div>
 
     <!-- ==========================================
          MODALS & INTERACTIVE OVERLAYS
          ========================================== -->
-
-    <!-- 1. Command Palette (⌘K / Ctrl+K) Modal -->
+    <!-- 1. Command Palette (⌘K) -->
     <div id="cmd-palette-modal" class="cmd-palette-modal" role="dialog" aria-modal="true" aria-labelledby="cmd-palette-search-input" inert>
         <div class="cmd-palette-backdrop" id="cmd-palette-backdrop"></div>
         <div class="cmd-palette-container">
             <div class="cmd-palette-dialog">
                 <div class="cmd-palette-header">
-                    <svg class="cmd-palette-search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="11" cy="11" r="8"></circle>
-                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    </svg>
-                    <input type="text" id="cmd-palette-search-input" class="cmd-palette-search-input" placeholder="Search sections, actions, recruiter info... (or press '/')" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="cmd-palette-results">
-                    <button type="button" id="cmd-palette-close" class="cmd-palette-close-btn" aria-label="Close command palette">
-                        <kbd class="cmd-key-badge">ESC</kbd>
-                    </button>
+                    <input type="text" id="cmd-palette-search-input" class="cmd-palette-search-input" placeholder="Search sections, projects, or actions... (or press '/')" autocomplete="off" spellcheck="false">
+                    <button type="button" id="cmd-palette-close" class="cmd-palette-close-btn" aria-label="Close command palette">ESC</button>
                 </div>
-
-                <div id="cmd-palette-results" class="cmd-palette-results" role="listbox">
-                    <!-- Dynamic / filtered items rendered by script.js -->
-                </div>
-
+                <div id="cmd-palette-results" class="cmd-palette-results" role="listbox"></div>
                 <div class="cmd-palette-footer">
-                    <div class="cmd-footer-hints">
-                        <span class="cmd-hint-item"><kbd class="cmd-key-badge">↑</kbd><kbd class="cmd-key-badge">↓</kbd> navigate</span>
-                        <span class="cmd-hint-item"><kbd class="cmd-key-badge">↵</kbd> select</span>
-                        <span class="cmd-hint-item"><kbd class="cmd-key-badge">ESC</kbd> close</span>
-                    </div>
-                    <div class="cmd-footer-brand">
-                        <span>Mohit Agarwal · Editorial Portfolio</span>
-                    </div>
+                    <span>↑↓ navigate · ↵ select · ESC close</span>
+                    <span>Mohit Agarwal</span>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 2. Recruiter Fast-Track Snapshot Modal -->
+    <!-- 2. Recruiter Fast-Track Modal -->
     <div id="recruiter-modal" class="recruiter-modal" role="dialog" aria-modal="true" aria-labelledby="recruiter-modal-title" inert>
         <div class="recruiter-backdrop" id="recruiter-backdrop"></div>
         <div class="recruiter-container">
@@ -1402,68 +1062,47 @@
                 <div class="recruiter-header">
                     <div class="recruiter-profile-wrap">
                         <div class="recruiter-avatar">MA</div>
-                        <div class="recruiter-intro">
-                            <div class="flex-row items-center gap-2">
-                                <h3 id="recruiter-modal-title" class="recruiter-name">Mohit Agarwal</h3>
-                                <span class="recruiter-status-pill">
-                                    <span class="recruiter-status-dot"></span>
-                                    <span>Available for 2026 Roles</span>
-                                </span>
-                            </div>
-                            <p class="recruiter-degree">B.Tech in Information Technology · AKGEC, Ghaziabad (2022–2026)</p>
+                        <div>
+                            <h3 id="recruiter-modal-title" class="recruiter-name">Mohit Agarwal</h3>
+                            <p class="recruiter-degree">B.Tech IT · AKGEC Ghaziabad (2022–2026) · Available for 2026 Roles</p>
                         </div>
                     </div>
-                    <button type="button" id="recruiter-modal-close" class="recruiter-close-btn" aria-label="Close fast-track snapshot">✕</button>
+                    <button type="button" id="recruiter-modal-close" class="recruiter-close-btn" aria-label="Close snapshot">✕</button>
                 </div>
 
                 <div class="recruiter-metrics-grid">
                     <div class="recruiter-metric-card">
                         <span class="metric-label">CURRENT CGPA</span>
-                        <div class="metric-val text-cyan">8.48 <span class="metric-denom">/ 10</span></div>
-                        <span class="metric-sub">AKGEC IT Batch</span>
+                        <div class="metric-val">8.48 / 10</div>
                     </div>
                     <div class="recruiter-metric-card">
-                        <span class="metric-label">PRIMARY ROLES</span>
-                        <div class="metric-val text-white">MLOps & Full-Stack</div>
-                        <span class="metric-sub">Production AI Architectures</span>
+                        <span class="metric-label">PRIMARY FOCUS</span>
+                        <div class="metric-val">MLOps &amp; Full-Stack</div>
                     </div>
                     <div class="recruiter-metric-card">
                         <span class="metric-label">CORE TOOLKIT</span>
-                        <div class="metric-val text-indigo">Python · Docker · PyTorch</div>
-                        <span class="metric-sub">FastEmbed · Next.js · Node.js</span>
+                        <div class="metric-val">Python · Docker · Next.js</div>
                     </div>
                     <div class="recruiter-metric-card">
-                        <span class="metric-label">KEY STAT</span>
-                        <div class="metric-val text-emerald">15k+ Image Pipeline</div>
-                        <span class="metric-sub">SIH Qualified Innovation</span>
+                        <span class="metric-label">KEY IMPACT</span>
+                        <div class="metric-val">15k+ Asset Pipeline</div>
                     </div>
                 </div>
 
-                <div class="recruiter-summary-box">
-                    <p class="recruiter-summary-text">
-                        High-velocity engineer specializing in end-to-end Machine Learning pipelines, distributed web systems, and real-time computer vision. Strong foundation in containerized deployments, retrieval-augmented generation (RAG), and full-lifecycle software engineering.
-                    </p>
-                </div>
+                <p class="recruiter-summary-text">
+                    Final-year engineer specializing in end-to-end Machine Learning pipelines, distributed web systems, and real-time computer vision. Strong foundation in containerized deployments, RAG retrieval, and full-lifecycle software engineering.
+                </p>
 
                 <div class="recruiter-quick-actions">
-                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="recruiter-action-btn recruiter-btn-primary" download="Mohit_Agarwal_Resume.pdf">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                        <span>Download Resume (PDF)</span>
-                    </a>
-                    <button type="button" id="recruiter-copy-email-btn" class="recruiter-action-btn recruiter-btn-secondary">
-                        <svg class="w-4 h-4 text-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                        <span>Copy Email</span>
-                    </button>
-                    <a href="mailto:mohitagarwal4215@gmail.com?subject=Opportunity%20Discussion%20with%20Mohit%20Agarwal" class="recruiter-action-btn recruiter-btn-secondary">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        <span>Direct Email</span>
-                    </a>
+                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="nb-btn nb-btn-dark" download="Mohit_Agarwal_Resume.pdf">Download Resume (PDF) ↓</a>
+                    <button type="button" id="recruiter-copy-email-btn" class="nb-btn nb-btn-outline">Copy Email</button>
+                    <a href="mailto:mohitagarwal4215@gmail.com?subject=Opportunity%20Discussion" class="nb-btn nb-btn-pink">Direct Email ↗</a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 3. Project Case Study Lightbox Modal -->
+    <!-- 3. Project Case Study Modal -->
     <div id="project-modal" class="project-modal" aria-hidden="true" role="dialog" aria-labelledby="project-modal-title" inert>
         <div class="project-modal-backdrop" id="project-modal-backdrop"></div>
         <div class="project-modal-container">
@@ -1479,24 +1118,23 @@
                 <div class="project-modal-body">
                     <p class="project-modal-desc" id="project-modal-desc"></p>
                     <div class="project-modal-tech-wrap">
-                        <h4 class="project-modal-tech-title">Technologies & Architecture</h4>
+                        <h4 class="project-modal-tech-title">Technologies &amp; Architecture</h4>
                         <div class="project-modal-pills" id="project-modal-pills"></div>
                     </div>
                 </div>
                 <div class="project-modal-footer">
-                    <a id="project-modal-contact-link" href="mailto:mohitagarwal4215@gmail.com" class="dossier-btn dossier-btn-primary">DISCUSS THIS SYSTEM ↗</a>
-                    <div id="project-modal-links" class="project-modal-links"></div>
+                    <a id="project-modal-contact-link" href="mailto:mohitagarwal4215@gmail.com" class="nb-btn nb-btn-dark">DISCUSS THIS SYSTEM ↗</a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 4. Interactive Gallery Lightbox -->
+    <!-- 4. Gallery Lightbox -->
     <div id="gallery-lightbox" class="gallery-lightbox" aria-hidden="true" role="dialog" inert>
         <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
         <div class="lightbox-container">
             <div class="lightbox-header">
-                <span class="lightbox-caption" id="lightbox-caption">Evidence Verification</span>
+                <span class="lightbox-caption" id="lightbox-caption">Verification Evidence</span>
                 <button type="button" id="lightbox-close-btn" class="lightbox-close" aria-label="Close Lightbox">✕</button>
             </div>
             <div class="lightbox-body">
@@ -1505,43 +1143,39 @@
                 <button type="button" class="lightbox-arrow arrow-next" id="lightbox-next-btn" aria-label="Next image">›</button>
             </div>
             <div class="lightbox-footer">
-                <span id="lightbox-counter">1 / 6</span>
-                <span class="lightbox-hint">Use ← and → keys to navigate · Esc to close</span>
+                <span id="lightbox-counter">1 / 26</span>
+                <span>Use ← and → keys · Esc to close</span>
             </div>
         </div>
     </div>
 
-    <!-- 5. Showreel Modal -->
+    <!-- 5. Highlights / Showreel Modal -->
     <div id="showreel-modal" class="showreel-modal" aria-hidden="true" role="dialog" inert>
         <div class="showreel-backdrop" id="showreel-backdrop"></div>
         <div class="showreel-container">
             <div class="showreel-header">
-                <span class="showreel-title">Mohit Agarwal · Engineering Highlights Showreel</span>
-                <button type="button" id="showreel-close-btn" class="showreel-close" aria-label="Close Showreel">✕</button>
+                <span>Mohit Agarwal · Engineering Highlights</span>
+                <button type="button" id="showreel-close-btn" class="showreel-close" aria-label="Close Highlights">✕</button>
             </div>
             <div class="showreel-body">
-                <div class="showreel-placeholder">
-                    <div class="showreel-inner-card">
-                        <span class="showreel-badge">ENGINEERING SHOWREEL</span>
-                        <h4>MLOps & Full-Stack Systems</h4>
-                        <p>CampusConnect Image Inference · Multimodal RAG Agent · Smart Parking Vision</p>
-                        <div class="showreel-tags-row">
-                            <span>PyTorch</span>
-                            <span>Docker</span>
-                            <span>Qdrant</span>
-                            <span>FastEmbed</span>
-                            <span>Next.js</span>
-                        </div>
-                    </div>
+                <span class="nb-tag-pill">ENGINEERING HIGHLIGHTS</span>
+                <h4>MLOps &amp; Full-Stack Systems</h4>
+                <p>15,420+ Image Inference Pipeline · Sub-38ms Qdrant Vector Search · AKGEC Web Portal · IIT Delhi WasteChakra Round 2 · SIH Internal Qualifier</p>
+                <div class="showreel-tags-row">
+                    <span>PyTorch</span>
+                    <span>Docker</span>
+                    <span>Qdrant</span>
+                    <span>FastEmbed</span>
+                    <span>Next.js 14</span>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 6. Glassmorphic Toast Notification Container -->
+    <!-- 6. Toast Notification Container -->
     <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
     <!-- Core Interactions Script -->
-    <script src="script.js?v=20261129b" defer></script>
+    <script src="script.js?v=20261206a" defer></script>
 </body>
 </html>

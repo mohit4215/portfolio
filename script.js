@@ -568,8 +568,7 @@ function initEditorialPortfolio() {
     // 5. PROJECT & EXPERIENCE CATEGORY FILTERS
     // ==========================================
     const projectFilterBtns = document.querySelectorAll('#project-filter-bar .filter-pill');
-    const projectSlides = document.querySelectorAll('#projects .proj-slide');
-    const projectRows = document.querySelectorAll('#projects .proj-row');
+    const projectSlides = document.querySelectorAll('#projects .proj-card');
 
     projectFilterBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -584,16 +583,11 @@ function initEditorialPortfolio() {
                 const match = filter === 'all' || cats.includes(filter);
                 slide.classList.toggle('is-filtered-out', !match);
             });
-
-            projectRows.forEach((row) => {
-                const visibleChildren = row.querySelectorAll('.proj-slide:not(.is-filtered-out)');
-                row.classList.toggle('is-filtered-out', visibleChildren.length === 0);
-            });
         });
     });
 
     const expFilterBtns = document.querySelectorAll('#exp-filter-bar .filter-pill');
-    const expRows = document.querySelectorAll('#experience .exp-row');
+    const expRows = document.querySelectorAll('#experience .exp-dark-card');
 
     expFilterBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
