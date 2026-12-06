@@ -92,12 +92,12 @@ body.is-loading {
 .intro-loader {
     position: fixed;
     inset: 0;
-    background: var(--cream);
+    background: var(--pink);
     z-index: 2000;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.6s ease;
+    transition: transform 0.9s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.8s ease;
 }
 
 .intro-loader.is-hidden {
@@ -109,15 +109,15 @@ body.is-loading {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1.25rem;
-    max-width: 460px;
+    gap: 1.5rem;
+    max-width: 480px;
     width: 90%;
 }
 
 .loader-signature {
     width: 100%;
     height: auto;
-    max-height: 140px;
+    max-height: 150px;
 }
 
 .sig-path {
@@ -126,14 +126,14 @@ body.is-loading {
     animation: sigDraw 2.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
 }
 
-.sig-1 { animation-delay: 0.3s; }
-.sig-2 { animation-delay: 0.65s; }
-.sig-3 { animation-delay: 1.0s; }
-.sig-4 { animation-delay: 1.35s; }
-.sig-5 { animation-delay: 1.7s; }
-.sig-6 { animation-delay: 2.05s; }
-.sig-7 { animation-delay: 2.4s; }
-.sig-8 { animation-delay: 2.75s; }
+.sig-1 { animation-delay: 0.35s; }
+.sig-2 { animation-delay: 0.7s; }
+.sig-3 { animation-delay: 1.05s; }
+.sig-4 { animation-delay: 1.4s; }
+.sig-5 { animation-delay: 1.75s; }
+.sig-6 { animation-delay: 2.1s; }
+.sig-7 { animation-delay: 2.45s; }
+.sig-8 { animation-delay: 2.8s; }
 
 @keyframes sigDraw {
     to { stroke-dashoffset: 0; }
@@ -143,20 +143,22 @@ body.is-loading {
     font-family: var(--font-mono);
     font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.24em;
     color: var(--ink);
     opacity: 0;
-    animation: fadeIn 0.6s 2.9s ease forwards;
+    animation: fadeIn 0.8s 3.1s ease forwards;
 }
 
 .loader-skip-hint {
     font-family: var(--font-mono);
-    font-size: 0.64rem;
-    letter-spacing: 0.14em;
-    color: var(--ink-muted);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: rgba(42, 19, 24, 0.72);
     cursor: pointer;
     opacity: 0;
-    animation: fadeIn 0.6s 1s ease forwards;
+    margin-top: 0.25rem;
+    animation: fadeIn 0.8s 1.2s ease forwards;
 }
 
 @keyframes fadeIn {
@@ -609,7 +611,7 @@ body.is-loading {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center top;
+    object-position: center 22%;
     display: block;
 }
 
@@ -1428,9 +1430,9 @@ body.is-loading {
 
 .contact-podium-img {
     width: 100%;
-    height: 280px;
+    height: 320px;
     object-fit: cover;
-    object-position: center 20%;
+    object-position: center 12%;
     display: block;
 }
 
