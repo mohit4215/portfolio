@@ -1079,10 +1079,135 @@ body.is-loading {
     border-top: var(--border-w) solid var(--ink);
 }
 
+.exp-controls-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.75rem;
+}
+
+.vehicle-switcher {
+    display: inline-flex;
+    gap: 0.35rem;
+    padding: 0.28rem;
+    border-radius: var(--radius-full);
+    background: rgba(253, 247, 240, 0.08);
+    border: 1.5px solid rgba(253, 247, 240, 0.25);
+}
+
+.vehicle-btn {
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: transparent;
+    border: none;
+    color: rgba(253, 247, 240, 0.75);
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.vehicle-btn:hover {
+    color: var(--cream);
+}
+
+.vehicle-btn.is-active {
+    background: var(--lime);
+    color: var(--ink);
+}
+
+.timeline-stage {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.timeline-rail {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.timeline-rail-track {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(253, 247, 240, 0.28) 0px,
+        rgba(253, 247, 240, 0.28) 10px,
+        transparent 10px,
+        transparent 20px
+    );
+    border-radius: 99px;
+}
+
+.timeline-rail-fill {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 0%;
+    background: linear-gradient(to bottom, var(--pink), var(--lime));
+    border-radius: 99px;
+    transition: height 0.08s linear;
+}
+
+.timeline-traveler {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--lime);
+    border: 2.5px solid var(--ink);
+    box-shadow: 0 0 0 3px var(--pink), 4px 4px 0 var(--ink);
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: top 0.08s linear, transform 0.2s ease;
+}
+
+.timeline-traveler .vehicle-svg {
+    display: none;
+}
+
+.timeline-traveler[data-vehicle="plane"] .vehicle-plane {
+    display: block;
+    transform: rotate(180deg);
+}
+
+.timeline-traveler[data-vehicle="bus"] .vehicle-bus {
+    display: block;
+}
+
+.timeline-traveler[data-vehicle="car"] .vehicle-car {
+    display: block;
+}
+
+.timeline-traveler.is-scrolling-up[data-vehicle="plane"] .vehicle-plane {
+    transform: rotate(0deg);
+}
+
 .exp-cards-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.75rem;
+    column-gap: 5rem;
+    row-gap: 2.25rem;
+    position: relative;
+    z-index: 2;
 }
 
 .exp-dark-card {
@@ -1942,6 +2067,21 @@ body.is-loading {
     .nav-menu-btn { display: inline-flex; }
     .projects-bento-grid, .exp-cards-grid, .gallery-grid {
         grid-template-columns: 1fr;
+    }
+    .exp-controls-wrap {
+        align-items: flex-start;
+    }
+    .timeline-stage {
+        padding-left: 3.25rem;
+    }
+    .timeline-rail {
+        left: 16px;
+        transform: none;
+        width: 38px;
+    }
+    .timeline-traveler {
+        width: 38px;
+        height: 38px;
     }
     .about-split {
         grid-template-columns: 1fr;

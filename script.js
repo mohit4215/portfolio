@@ -343,6 +343,10 @@ function initEditorialPortfolio() {
     const scrollProgressBar = document.getElementById('scroll-progress-bar');
     const siteNav = document.getElementById('site-nav');
     const heroScrollCue = document.getElementById('hero-scroll-cue');
+    const timelineStage = document.getElementById('timeline-stage');
+    const timelineRailFill = document.getElementById('timeline-rail-fill');
+    const timelineTraveler = document.getElementById('timeline-traveler');
+    let lastScrollY = window.pageYOffset || 0;
 
     let scrollTicking = false;
     const updateScrollMetrics = () => {
@@ -359,6 +363,25 @@ function initEditorialPortfolio() {
         if (siteNav) {
             siteNav.classList.toggle('scrolled', scrollY > 60);
         }
+
+        // Scroll-driven Timeline Vehicle (Plane / Bus / Car)
+        if (timelineStage && timelineRailFill && timelineTraveler) {
+            const rect = timelineStage.getBoundingClientRect();
+            const winH = window.innerHeight || 800;
+            const rawProgress = rect.height > 0 ? ((winH * 0.52) - rect.top) / rect.height : 0;
+            const progress = Math.min(1, Math.max(0, rawProgress));
+            const pctStr = `${(progress * 100).toFixed(2)}%`;
+
+            timelineRailFill.style.height = pctStr;
+            timelineTraveler.style.top = pctStr;
+
+            if (scrollY < lastScrollY - 2) {
+                timelineTraveler.classList.add('is-scrolling-up');
+            } else if (scrollY > lastScrollY + 2) {
+                timelineTraveler.classList.remove('is-scrolling-up');
+            }
+        }
+        lastScrollY = scrollY;
 
         // Scroll cue flip
         if (heroScrollCue) {
@@ -588,6 +611,19 @@ function initEditorialPortfolio() {
 
     const expFilterBtns = document.querySelectorAll('#exp-filter-bar .filter-pill');
     const expRows = document.querySelectorAll('#experience .exp-dark-card');
+
+    // Timeline vehicle mode switcher (Plane / Bus / Car)
+    const vehicleBtns = document.querySelectorAll('#vehicle-switcher .vehicle-btn');
+    vehicleBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const mode = btn.getAttribute('data-vehicle');
+            if (!mode || !timelineTraveler) return;
+            SoundEngine.playClick();
+            vehicleBtns.forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            timelineTraveler.setAttribute('data-vehicle', mode);
+        });
+    });
 
     expFilterBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
