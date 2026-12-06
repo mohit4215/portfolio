@@ -1082,23 +1082,25 @@ body.is-loading {
 .exp-cards-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    gap: 1.75rem;
 }
 
 .exp-dark-card {
-    background: rgba(253, 247, 240, 0.04);
-    border: 1.5px solid rgba(253, 247, 240, 0.2);
+    background: var(--cream);
+    color: var(--ink);
+    border: var(--border-w) solid var(--ink);
     border-radius: var(--radius-md);
-    padding: 1.75rem;
+    box-shadow: 6px 6px 0 var(--pink);
+    padding: 1.85rem;
     display: flex;
     flex-direction: column;
-    gap: 0.55rem;
-    transition: border-color 0.2s ease, transform 0.2s ease;
+    gap: 0.65rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .exp-dark-card:hover {
-    border-color: var(--pink);
-    transform: translateY(-3px);
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--pink);
 }
 
 .exp-card-head {
@@ -1106,45 +1108,59 @@ body.is-loading {
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-bottom: 0.25rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.2rem;
+    border-bottom: 1.5px solid rgba(42, 19, 24, 0.12);
 }
 
-.exp-date-pill {
+.exp-num-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--cream);
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    color: var(--pink);
 }
 
 .exp-cat-tag {
-    padding: 0.18rem 0.55rem;
+    padding: 0.24rem 0.75rem;
     border-radius: var(--radius-full);
-    background: rgba(255, 75, 145, 0.16);
-    border: 1px solid rgba(255, 75, 145, 0.45);
+    border: 1.5px solid var(--ink);
     font-family: var(--font-mono);
-    font-size: 0.62rem;
+    font-size: 0.65rem;
     font-weight: 700;
-    color: var(--pink-soft);
+    color: var(--ink);
 }
+
+.tag-lime { background: var(--lime); }
+.tag-blue { background: var(--blue); }
+.tag-pink { background: var(--pink-soft); }
 
 .exp-card-role {
     font-family: var(--font-display);
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--cream);
+    font-size: 1.38rem;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.15;
 }
 
 .exp-card-org {
     font-family: var(--font-mono);
     font-size: 0.78rem;
-    color: rgba(253, 247, 240, 0.72);
+    font-weight: 700;
+    color: var(--pink);
 }
 
 .exp-card-desc {
-    font-size: 0.9rem;
-    color: rgba(253, 247, 240, 0.8);
+    font-size: 0.92rem;
+    color: var(--ink-muted);
     line-height: 1.55;
-    margin-top: 0.25rem;
+    margin-top: 0.15rem;
 }
 
 /* --------------------------------------------------------------------------
