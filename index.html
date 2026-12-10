@@ -531,12 +531,6 @@
                     </div>
 
                     <div class="exp-controls-wrap">
-                        <div class="vehicle-switcher" id="vehicle-switcher" role="group" aria-label="Select timeline vehicle">
-                            <button type="button" class="vehicle-btn is-active" data-vehicle="plane" title="Plane mode">✈ PLANE</button>
-                            <button type="button" class="vehicle-btn" data-vehicle="bus" title="Bus mode">🚌 BUS</button>
-                            <button type="button" class="vehicle-btn" data-vehicle="car" title="Car mode">🚗 CAR</button>
-                        </div>
-
                         <div class="filter-bar filter-bar-dark" id="exp-filter-bar" role="group" aria-label="Filter experience">
                             <button type="button" class="filter-pill is-active" data-exp-filter="all">ALL (8)</button>
                             <button type="button" class="filter-pill" data-exp-filter="tech">TECH &amp; LEAD</button>
@@ -547,19 +541,13 @@
                 </div>
 
                 <div class="timeline-stage" id="timeline-stage">
-                    <!-- Central Scroll-Animated Highway / Flight Track -->
+                    <!-- Central Scroll-Animated Flight Track -->
                     <div class="timeline-rail" aria-hidden="true">
                         <div class="timeline-rail-track"></div>
                         <div class="timeline-rail-fill" id="timeline-rail-fill"></div>
-                        <div class="timeline-traveler" id="timeline-traveler" data-vehicle="plane">
+                        <div class="timeline-traveler" id="timeline-traveler">
                             <svg class="vehicle-svg vehicle-plane" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
                                 <path d="M21 16v-2l-8-5V3.5A1.5 1.5 0 0 0 11.5 2 1.5 1.5 0 0 0 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
-                            </svg>
-                            <svg class="vehicle-svg vehicle-bus" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
-                                <path d="M4 16c0 .88.39 1.67 1 2.22V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h8v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4v10zm3.5 1c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm9 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm1.5-6H6V6h12v5z"/>
-                            </svg>
-                            <svg class="vehicle-svg vehicle-car" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
-                                <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
                             </svg>
                         </div>
                     </div>

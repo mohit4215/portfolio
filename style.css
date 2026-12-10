@@ -1090,37 +1090,6 @@ section[id] {
     gap: 0.75rem;
 }
 
-.vehicle-switcher {
-    display: inline-flex;
-    gap: 0.35rem;
-    padding: 0.28rem;
-    border-radius: var(--radius-full);
-    background: rgba(253, 247, 240, 0.08);
-    border: 1.5px solid rgba(253, 247, 240, 0.25);
-}
-
-.vehicle-btn {
-    padding: 0.3rem 0.75rem;
-    border-radius: var(--radius-full);
-    background: transparent;
-    border: none;
-    color: rgba(253, 247, 240, 0.75);
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: all 0.15s ease;
-}
-
-.vehicle-btn:hover {
-    color: var(--cream);
-}
-
-.vehicle-btn.is-active {
-    background: var(--lime);
-    color: var(--ink);
-}
-
 .timeline-stage {
     position: relative;
     padding: 1rem 0;
@@ -1184,24 +1153,13 @@ section[id] {
     transition: top 0.08s linear, transform 0.2s ease;
 }
 
-.timeline-traveler .vehicle-svg {
-    display: none;
-}
-
-.timeline-traveler[data-vehicle="plane"] .vehicle-plane {
+.timeline-traveler .vehicle-plane {
     display: block;
     transform: rotate(180deg);
+    transition: transform 0.2s ease;
 }
 
-.timeline-traveler[data-vehicle="bus"] .vehicle-bus {
-    display: block;
-}
-
-.timeline-traveler[data-vehicle="car"] .vehicle-car {
-    display: block;
-}
-
-.timeline-traveler.is-scrolling-up[data-vehicle="plane"] .vehicle-plane {
+.timeline-traveler.is-scrolling-up .vehicle-plane {
     transform: rotate(0deg);
 }
 

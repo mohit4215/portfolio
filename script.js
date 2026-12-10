@@ -612,19 +612,6 @@ function initEditorialPortfolio() {
     const expFilterBtns = document.querySelectorAll('#exp-filter-bar .filter-pill');
     const expRows = document.querySelectorAll('#experience .exp-dark-card');
 
-    // Timeline vehicle mode switcher (Plane / Bus / Car)
-    const vehicleBtns = document.querySelectorAll('#vehicle-switcher .vehicle-btn');
-    vehicleBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-            const mode = btn.getAttribute('data-vehicle');
-            if (!mode || !timelineTraveler) return;
-            SoundEngine.playClick();
-            vehicleBtns.forEach((b) => b.classList.remove('is-active'));
-            btn.classList.add('is-active');
-            timelineTraveler.setAttribute('data-vehicle', mode);
-        });
-    });
-
     expFilterBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
             const filter = btn.getAttribute('data-exp-filter');
