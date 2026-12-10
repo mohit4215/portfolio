@@ -938,8 +938,8 @@ function initEditorialPortfolio() {
     // ==========================================
     // 11. ONE-CLICK EMAIL CLIPBOARD COPY
     // ==========================================
-    async function copyEmailAddress(triggerBtn) {
-        const email = 'mohitagarwal4215@gmail.com';
+    async function copyEmailAddress(triggerBtn, customEmail) {
+        const email = customEmail || 'mohitagarwal4215@gmail.com';
         let copied = false;
 
         if (navigator.clipboard) {
@@ -989,7 +989,15 @@ function initEditorialPortfolio() {
     if (contactCopyBtn) {
         contactCopyBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            copyEmailAddress(contactCopyBtn);
+            copyEmailAddress(contactCopyBtn, 'mohitagarwal4215@gmail.com');
+        });
+    }
+
+    const contactCopySosBtn = document.getElementById('contact-copy-sos-btn');
+    if (contactCopySosBtn) {
+        contactCopySosBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            copyEmailAddress(contactCopySosBtn, 'mohit@soslab.tech');
         });
     }
 

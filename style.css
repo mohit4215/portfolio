@@ -1589,10 +1589,21 @@ section[id] {
     box-shadow: var(--shadow-hard);
     padding: 1.25rem 1.5rem;
     display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-email-row {
+    display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
     flex-wrap: wrap;
+}
+
+.contact-email-row--alt {
+    padding-top: 1rem;
+    border-top: 1.5px solid rgba(42, 19, 24, 0.14);
 }
 
 .email-card-label {
