@@ -370,10 +370,10 @@ function initEditorialPortfolio() {
             const winH = window.innerHeight || 800;
             const rawProgress = rect.height > 0 ? ((winH * 0.52) - rect.top) / rect.height : 0;
             const progress = Math.min(1, Math.max(0, rawProgress));
-            const pctStr = `${(progress * 100).toFixed(2)}%`;
+            const clampedPct = (4 + progress * 92).toFixed(2);
 
-            timelineRailFill.style.height = pctStr;
-            timelineTraveler.style.top = pctStr;
+            timelineRailFill.style.height = `${clampedPct}%`;
+            timelineTraveler.style.top = `${clampedPct}%`;
 
             if (scrollY < lastScrollY - 2) {
                 timelineTraveler.classList.add('is-scrolling-up');

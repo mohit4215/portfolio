@@ -70,6 +70,10 @@ body.is-loading {
     margin: 0 auto;
 }
 
+section[id] {
+    scroll-margin-top: 74px;
+}
+
 .is-filtered-out {
     display: none !important;
 }
@@ -1204,13 +1208,15 @@ body.is-loading {
 .exp-cards-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    column-gap: 5rem;
-    row-gap: 2.25rem;
+    column-gap: 5.5rem;
+    row-gap: 2.5rem;
+    align-items: start;
     position: relative;
     z-index: 2;
 }
 
 .exp-dark-card {
+    position: relative;
     background: var(--cream);
     color: var(--ink);
     border: var(--border-w) solid var(--ink);
@@ -1221,6 +1227,30 @@ body.is-loading {
     flex-direction: column;
     gap: 0.65rem;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Staggered alternating timeline on desktop */
+.exp-dark-card:nth-child(even) {
+    margin-top: 3rem;
+}
+
+/* Horizontal connector lines from cards to central rail */
+.exp-dark-card::before {
+    content: "";
+    position: absolute;
+    top: 2.25rem;
+    width: 2.75rem;
+    height: 2.5px;
+    background: rgba(253, 247, 240, 0.45);
+    pointer-events: none;
+}
+
+.exp-dark-card:nth-child(odd)::before {
+    right: -2.85rem;
+}
+
+.exp-dark-card:nth-child(even)::before {
+    left: -2.85rem;
 }
 
 .exp-dark-card:hover {
@@ -2072,16 +2102,24 @@ body.is-loading {
         align-items: flex-start;
     }
     .timeline-stage {
-        padding-left: 3.25rem;
+        padding-left: 4.25rem;
     }
     .timeline-rail {
-        left: 16px;
+        left: 14px;
         transform: none;
         width: 38px;
     }
     .timeline-traveler {
         width: 38px;
         height: 38px;
+    }
+    .exp-dark-card:nth-child(even) {
+        margin-top: 0;
+    }
+    .exp-dark-card::before {
+        left: -2.15rem !important;
+        right: auto !important;
+        width: 2.15rem;
     }
     .about-split {
         grid-template-columns: 1fr;
