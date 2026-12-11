@@ -1066,18 +1066,19 @@ section[id] {
 
 .timeline-stage {
     position: relative;
-    padding: 1rem 0;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0.75rem 0 0.75rem 5.5rem;
 }
 
 .timeline-rail {
     position: absolute;
     top: 0;
     bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 20px;
     width: 48px;
     pointer-events: none;
-    z-index: 3;
+    z-index: 4;
 }
 
 .timeline-rail-track {
@@ -1138,11 +1139,9 @@ section[id] {
 }
 
 .exp-cards-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    column-gap: 5.5rem;
-    row-gap: 2.5rem;
-    align-items: start;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
     position: relative;
     z-index: 2;
 }
@@ -1154,35 +1153,23 @@ section[id] {
     border: var(--border-w) solid var(--ink);
     border-radius: var(--radius-md);
     box-shadow: 6px 6px 0 var(--pink);
-    padding: 1.85rem;
+    padding: 1.5rem 1.85rem;
     display: flex;
     flex-direction: column;
-    gap: 0.65rem;
+    gap: 0.75rem;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Staggered alternating timeline on desktop */
-.exp-dark-card:nth-child(even) {
-    margin-top: 3rem;
-}
-
-/* Horizontal connector lines from cards to central rail */
+/* Horizontal connector line from left flight track to each card */
 .exp-dark-card::before {
     content: "";
     position: absolute;
-    top: 2.25rem;
-    width: 2.75rem;
+    top: 2.15rem;
+    left: -2.85rem;
+    width: 2.85rem;
     height: 2.5px;
     background: rgba(253, 247, 240, 0.45);
     pointer-events: none;
-}
-
-.exp-dark-card:nth-child(odd)::before {
-    right: -2.85rem;
-}
-
-.exp-dark-card:nth-child(even)::before {
-    left: -2.85rem;
 }
 
 .exp-dark-card:hover {
@@ -1194,10 +1181,16 @@ section[id] {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
+    gap: 1rem;
+    flex-wrap: wrap;
     padding-bottom: 0.75rem;
-    margin-bottom: 0.2rem;
     border-bottom: 1.5px solid rgba(42, 19, 24, 0.12);
+}
+
+.exp-head-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 .exp-num-pill {
@@ -1206,6 +1199,7 @@ section[id] {
     justify-content: center;
     width: 32px;
     height: 32px;
+    flex-shrink: 0;
     border-radius: 50%;
     background: var(--ink);
     color: var(--cream);
@@ -2045,24 +2039,19 @@ section[id] {
         align-items: flex-start;
     }
     .timeline-stage {
-        padding-left: 4.25rem;
+        padding-left: 4.1rem;
     }
     .timeline-rail {
-        left: 14px;
-        transform: none;
+        left: 10px;
         width: 38px;
     }
     .timeline-traveler {
         width: 38px;
         height: 38px;
     }
-    .exp-dark-card:nth-child(even) {
-        margin-top: 0;
-    }
     .exp-dark-card::before {
-        left: -2.15rem !important;
-        right: auto !important;
-        width: 2.15rem;
+        left: -2.25rem;
+        width: 2.25rem;
     }
     .about-split {
         grid-template-columns: 1fr;
