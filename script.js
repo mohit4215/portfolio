@@ -801,8 +801,8 @@ function initEditorialPortfolio() {
 
     const projectData = {
         'akg-portal': {
-            title: 'AKG University Web Portal',
-            context: 'Official University Web Platform · AKGEC',
+            title: 'Ajay Kumar Garg University Portal',
+            context: 'Official University Web Platform · AKGU (akgu.edu.in)',
             desc: 'Engineered a modern, full-stack university web portal utilizing Next.js and Payload CMS for scalable and efficient content management. Designed for high concurrency and structured role-based administrative publishing.',
             pills: ['Next.js 14', 'Payload CMS', 'TypeScript', 'Tailwind CSS', 'Production Architecture']
         },
