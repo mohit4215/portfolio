@@ -807,8 +807,8 @@ function initEditorialPortfolio() {
             pills: ['Next.js 14', 'Payload CMS', 'TypeScript', 'Tailwind CSS', 'Production Architecture']
         },
         'waste-routing': {
-            title: 'Predictive Waste-Routing Engine',
-            context: 'WasteChakra 2026 · IIT Delhi Round 2 Qualifier',
+            title: "Waste Chakra '26",
+            context: 'Waste Chakra 2026 · IIT Delhi Round 2 Qualifier',
             desc: 'Conceptualized and designed an intelligent route-prediction and capacity-allocation engine for WasteChakra 2026 at IIT Delhi. Leveraged OpenCV bin telemetry and heuristics to minimize municipal carbon footprints.',
             pills: ['Python', 'MLOps', 'OpenCV', 'Fleet Optimization', 'Heuristics']
         },
