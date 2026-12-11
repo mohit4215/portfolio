@@ -819,10 +819,10 @@ function initEditorialPortfolio() {
             pills: ['FastAPI', 'PyTorch', 'FAISS / pgvector', 'Celery', 'React 18', 'Docker']
         },
         'sutram': {
-            title: 'Sutram — Algorithmic Innovation',
-            context: 'Smart India Hackathon (SIH) · Internal Qualifier',
-            desc: 'Successfully qualified the Internal Smart India Hackathon (SIH) with the proposed solution named "Sutram", developing a targeted algorithmic approach to solve national Problem Statement 168.',
-            pills: ['Problem Statement 168', 'Algorithmic Formulation', 'SIH Qualifier', 'System Modeling']
+            title: 'Sutram — Offline Sensor Navigation',
+            context: "Smart India Hackathon (SIH '26) · PS 168",
+            desc: 'An offline GPS-style navigation app built for Smart India Hackathon 2026 (Problem Statement 168) that guides users without internet connectivity using onboard phone sensors.',
+            pills: ["SIH '26", 'PS 168', 'Offline Navigation', 'Phone Sensors']
         },
         'startup-conclave': {
             title: 'Startup Conclave Official Platform',
