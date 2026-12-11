@@ -997,12 +997,13 @@ section[id] {
 }
 
 .pv-mono-link {
-    color: var(--ink);
+    color: inherit;
     text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .pv-mono-link:hover {
-    color: var(--pink);
+    opacity: 0.78;
 }
 
 .proj-card-actions {
@@ -1014,7 +1015,7 @@ section[id] {
 .proj-visit-pill {
     padding: 0.45rem 0.85rem;
     border-radius: var(--radius-full);
-    background: var(--lime);
+    background: var(--cream);
     border: 1.5px solid var(--ink);
     box-shadow: 2px 2px 0 var(--ink);
     color: var(--ink);
