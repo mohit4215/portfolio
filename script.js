@@ -812,11 +812,11 @@ function initEditorialPortfolio() {
             desc: 'Conceptualized and designed an intelligent route-prediction and capacity-allocation engine for WasteChakra 2026 at IIT Delhi. Leveraged OpenCV bin telemetry and heuristics to minimize municipal carbon footprints.',
             pills: ['Python', 'MLOps', 'OpenCV', 'Fleet Optimization', 'Heuristics']
         },
-        'study-partner': {
-            title: 'StudyPartner EdTech Ecosystem',
-            context: 'Collaborative Learning Platform · AKTU',
-            desc: 'Engineered an LLM-assisted collaborative learning hub tailored for AKTU students. Features WebSocket-powered synchronized focus rooms, real-time voice discussions, and syllabus Q&A with Gemini API.',
-            pills: ['FastAPI', 'WebSockets', 'PostgreSQL', 'Gemini API', 'Mini Project']
+        'poach': {
+            title: 'Poach — Academic Originality Engine',
+            context: 'Production NLP & Plagiarism Verification · 120/120 Pytest Passing',
+            desc: 'Enterprise academic integrity and originality verification platform built with FastAPI, PyTorch, FAISS/pgvector, Celery, and React 18. Features millisecond multi-tier NLP verification, adversarial homoglyph unmasking, cross-cohort collusion matrix detection, and 4 global open-access academic pipelines (600M+ works).',
+            pills: ['FastAPI', 'PyTorch', 'FAISS / pgvector', 'Celery', 'React 18', 'Docker']
         },
         'sutram': {
             title: 'Sutram — Algorithmic Innovation',
@@ -1044,7 +1044,7 @@ function initEditorialPortfolio() {
     const COMMANDS = [
         { id: 'nav-home', group: 'Navigation', title: 'Home / Hero', desc: 'Jump to top intro statement', icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6', action: 'jump', target: '#top', badge: 'Jump ↵' },
         { id: 'nav-roles', group: 'Navigation', title: 'Capabilities & Roles', desc: 'MLOps, Full-Stack, AI RAG, Vision', icon: 'M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z', action: 'jump', target: '#roles', badge: 'Jump ↵' },
-        { id: 'nav-projects', group: 'Navigation', title: 'Featured Works', desc: 'AKG Portal, Waste-Routing, StudyPartner, Sutram', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10', action: 'jump', target: '#projects', badge: 'Jump ↵' },
+        { id: 'nav-projects', group: 'Navigation', title: 'Featured Works', desc: 'AKGU Portal, Waste Chakra, Poach, Sutram', icon: 'M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10', action: 'jump', target: '#projects', badge: 'Jump ↵' },
         { id: 'nav-exp', group: 'Navigation', title: 'Experience Timeline', desc: 'Omnikon, SoS HR Lead, SIH Coordinator', icon: 'M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z', action: 'jump', target: '#experience', badge: 'Jump ↵' },
         { id: 'nav-achieve', group: 'Navigation', title: 'Achievements & Milestones', desc: 'TechXtract Winner, WasteChakra R2, 8.48 CGPA', icon: 'M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z', action: 'jump', target: '#achievements', badge: 'Jump ↵' },
         { id: 'nav-gallery', group: 'Navigation', title: 'Archival Gallery', desc: 'DTU, IIT Delhi, Certifications evidence', icon: 'M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z', action: 'jump', target: '#gallery', badge: 'Jump ↵' },
