@@ -264,33 +264,7 @@ function initEditorialPortfolio() {
         };
     })();
 
-    // 0B. SOUND TOGGLE UI
-    const soundToggle = document.getElementById('sound-toggle');
-    const soundLabel = document.getElementById('sound-label');
-
-    function updateSoundUI(active) {
-        if (!soundToggle) return;
-        if (active) {
-            soundToggle.classList.add('is-active');
-            soundToggle.setAttribute('aria-pressed', 'true');
-            soundToggle.setAttribute('title', 'Sound feedback enabled. Click to mute.');
-            if (soundLabel) soundLabel.textContent = 'SOUND ON';
-        } else {
-            soundToggle.classList.remove('is-active');
-            soundToggle.setAttribute('aria-pressed', 'false');
-            soundToggle.setAttribute('title', 'Sound feedback muted. Click to enable.');
-            if (soundLabel) soundLabel.textContent = 'SOUND OFF';
-        }
-    }
-
-    if (soundToggle) {
-        updateSoundUI(SoundEngine.isEnabled());
-        soundToggle.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const newState = SoundEngine.toggle();
-            updateSoundUI(newState);
-        });
-    }
+    function updateSoundUI() {}
 
     // ==========================================
     // 1. PRELOADER DISMISSAL
@@ -629,46 +603,48 @@ function initEditorialPortfolio() {
     });
 
     // ==========================================
-    // 6. ACHIEVEMENTS CAROUSEL SLIDER
+    // 6. ACHIEVEMENTS CAROUSEL SLIDER (3 PER PAGE)
     // ==========================================
-    const achieveTrack = document.getElementById('achieve-track');
-    const achieveViewport = document.getElementById('achieve-viewport');
     const achievePrevBtn = document.getElementById('achieve-prev-btn');
     const achieveNextBtn = document.getElementById('achieve-next-btn');
     const achieveFill = document.getElementById('achieve-progress-fill');
     const achieveCounter = document.getElementById('achieve-counter');
     const achieveCards = document.querySelectorAll('.achieve-card');
 
-    let currentAchieveIdx = 0;
-    const totalAchieve = achieveCards.length || 8;
+    const achievePerPage = 3;
+    const totalAchieve = achieveCards.length || 9;
+    const totalAchievePages = Math.max(1, Math.ceil(totalAchieve / achievePerPage));
+    let currentAchievePage = 0;
 
-    function updateAchieveSlider(index) {
-        currentAchieveIdx = Math.max(0, Math.min(totalAchieve - 1, index));
-        const cardWidth = 360 + 28; // width + gap
-        if (achieveViewport) {
-            achieveViewport.scrollTo({
-                left: currentAchieveIdx * cardWidth,
-                behavior: prefersReducedMotion ? 'auto' : 'smooth'
-            });
-        }
+    function updateAchieveSlider(pageIndex) {
+        currentAchievePage = Math.max(0, Math.min(totalAchievePages - 1, pageIndex));
+        const start = currentAchievePage * achievePerPage;
+        const end = start + achievePerPage;
+
+        achieveCards.forEach((card, idx) => {
+            card.classList.toggle('is-hidden', idx < start || idx >= end);
+        });
+
         if (achieveFill) {
-            achieveFill.style.width = `${((currentAchieveIdx + 1) / totalAchieve) * 100}%`;
+            achieveFill.style.width = `${((currentAchievePage + 1) / totalAchievePages) * 100}%`;
         }
         if (achieveCounter) {
-            achieveCounter.textContent = `${currentAchieveIdx + 1} / ${totalAchieve}`;
+            achieveCounter.textContent = `${currentAchievePage + 1} / ${totalAchievePages}`;
         }
     }
+
+    updateAchieveSlider(0);
 
     if (achievePrevBtn) {
         achievePrevBtn.addEventListener('click', () => {
             SoundEngine.playClick();
-            updateAchieveSlider(currentAchieveIdx - 1);
+            updateAchieveSlider(currentAchievePage - 1);
         });
     }
     if (achieveNextBtn) {
         achieveNextBtn.addEventListener('click', () => {
             SoundEngine.playClick();
-            updateAchieveSlider(currentAchieveIdx + 1);
+            updateAchieveSlider(currentAchievePage + 1);
         });
     }
 
